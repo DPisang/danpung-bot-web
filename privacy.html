@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 — 단풍봇 (Danpung Bot)</title>
+  <meta name="description" content="디스코드 봇 단풍봇의 공식 개인정보처리방침(Privacy Policy)입니다." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar" src="assets/img/logo.png" alt="단풍봇" />
+        <span>단풍봇</span>
+        <span class="app-badge">APP</span>
+      </a>
+
+      <nav class="nav-links" aria-label="메뉴">
+        <a href="index.html#features" class="">주 기능</a>
+        <a href="index.html#preview">미리보기</a>
+        <a href="index.html#updates">공지·패치</a>
+        <a href="index.html#commands">명령어</a>
+        <a href="terms.html" class="">이용약관</a>
+        <a href="privacy.html" class="active">개인정보처리방침</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-outline" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" data-link="invite" href="#invite-pending">봇 초대 <span class="btn-tag">준비 중</span></a>
+      </div>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="index.html#features">주 기능</a>
+        <a href="index.html#preview">실제 동작 미리보기</a>
+        <a href="index.html#updates">최근 공지 · 최근 패치</a>
+        <a href="index.html#commands">명령어 목록</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <a class="btn btn-outline" style="flex:1;" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" style="flex:1;" data-link="invite" href="#invite-pending">봇 초대 <span class="btn-tag">준비 중</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="legal-header">
+    <div class="container">
+      <h1>단풍봇 개인정보처리방침</h1>
+      <p class="section-note">단풍봇이 서비스 제공을 위해 처리하는 최소한의 Discord 식별자, 게임·설정 데이터 및 외부 API 연동 내역을 투명하게 안내합니다.</p>
+      <div class="legal-meta">
+        <span><strong>시행일:</strong> 2026년 12월 27일</span>
+        <span><strong>최종 개정일:</strong> 2026년 12월 27일</span>
+        <span><strong>개인정보 보호책임자(운영자):</strong> 이상 (_i_sang)</span>
+        <span><strong>문의·삭제 요청:</strong> <a data-link="support" href="https://discord.gg/kFcyNQNSje">공식 서포트 서버</a></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container legal-layout">
+    <aside class="legal-toc" aria-label="개인정보처리방침 목차">
+      <h3>목차</h3>
+      <ul>
+        <li><a href="#p1">제1조 (총칙 및 최소 수집 원칙)</a></li>
+        <li><a href="#p2">제2조 (수집·처리하는 정보 항목)</a></li>
+        <li><a href="#p3">제3조 (메시지 원문 및 로그 처리)</a></li>
+        <li><a href="#p4">제4조 (정보의 수집 방법)</a></li>
+        <li><a href="#p5">제5조 (정보의 처리 및 이용 목적)</a></li>
+        <li><a href="#p6">제6조 (보유 기간 및 자동 정리)</a></li>
+        <li><a href="#p7">제7조 (외부 서비스 및 API 연동)</a></li>
+        <li><a href="#p8">제8조 (제3자 제공 및 위탁 금지)</a></li>
+        <li><a href="#p9">제9조 (이용자 권리 및 삭제 요청)</a></li>
+        <li><a href="#p10">제10조 (파기 방법 및 안전성 조치)</a></li>
+        <li><a href="#p11">제11조 (아동 보호 및 책임자 안내)</a></li>
+      </ul>
+    </aside>
+
+    <article class="legal-article">
+      <div class="legal-callout info">
+        <strong>한눈에 보는 핵심 안내:</strong>
+        단풍봇은 실명, 주민등록번호, 이메일, 전화번호, 비밀번호, 결제 정보 등 민감한 현실 신원 정보를 <strong>일절 수집하지 않습니다.</strong>
+        또한 일반 채팅 메시지 원문은 서버 디스크에 저장하지 않으며(파일 로깅 기본 비활성화), 이용자는 언제든 서포트 서버를 통해 본인 게임 데이터의 열람·삭제를 요청할 수 있습니다.
+      </div>
+
+      <section id="p1">
+        <h2>제1조 (총칙 및 최소 수집 원칙)</h2>
+        <p>운영자 <strong>이상 (_i_sang)</strong>(이하 &ldquo;운영자&rdquo;)은 개인정보 보호법 및 Discord 개발자 정책(Developer Policy)을 준수하여, 디스코드 봇 <strong>단풍봇(Danpung Bot)</strong>의 기능 제공에 반드시 필요한 최소한의 정보만을 수집·처리합니다. 본 방침은 단풍봇의 실제 동작 코드에 기반하여 어떤 데이터가 왜 저장되고 언제 파기되는지를 명확히 공개합니다.</p>
+      </section>
+
+      <section id="p2">
+        <h2>제2조 (수집·처리하는 정보 항목)</h2>
+        <p>단풍봇은 현실의 개인 신원 정보(실명, 연락처, 주소, 금융 정보 등)를 수집하지 않으며, Discord 플랫폼이 제공하는 숫자 식별자(Snowflake ID)와 이용자가 직접 생성한 게임·설정 데이터만을 아래 표와 같이 JSON 데이터 파일 형태로 저장합니다.</p>
+
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead>
+              <tr>
+                <th style="width:20%;">구분</th>
+                <th style="width:44%;">세부 저장 항목</th>
+                <th style="width:36%;">관련 저장 파일 (예시)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Discord 기본 식별자</strong></td>
+                <td>사용자 ID(User ID), 서버 ID(Guild ID), 채널 ID(Channel ID), 메시지 ID(Message ID), 표시명(실시간 조회용)</td>
+                <td>모든 데이터 파일의 키(Key) 값으로 사용</td>
+              </tr>
+              <tr>
+                <td><strong>경제 · 단풍거래소</strong></td>
+                <td>보유 골드(G), 보유 주식 종목·수량·평균 매수가, 누적 실현 손익·매매 횟수·상폐 횟수·최근 상폐 청산 내역(최대 5건), 대주주 현황, 다음 턴 예측전 대기 베팅 및 전적(승/패/무/연승/일일 횟수/최근 5건), 주식 알림 설정(방식·상폐범위·예측 DM·기준 서버/채널 ID)</td>
+                <td><code>money.json</code>, <code>portfolio.json</code>, <code>portfolio_avg.json</code>, <code>stock_stats.json</code>, <code>stock_state.json</code>, <code>stock_shareholders.json</code>, <code>stock_alerts.json</code></td>
+              </tr>
+              <tr>
+                <td><strong>낚시 · 물고기 도감</strong></td>
+                <td>낚시 레벨·경험치, 국가별 포획 물고기 도감 및 최대 길이(cm), 보유·장착 낚싯대, 보유 미끼, 현재 출조 국가</td>
+                <td><code>fishing_levels.json</code>, <code>fishlist.json</code>, <code>user_gear.json</code>, <code>user_equipped.json</code>, <code>fishing_baits.json</code>, <code>user_environment.json</code></td>
+              </tr>
+              <tr>
+                <td><strong>단풍이 · 결투 · 도박 · 미니게임</strong></td>
+                <td>단풍이 이름·성격·레벨·경험치·기분·강화 수치·전적·탐험 진행 정보·소모품, 공식 결투 승패·점수·연승, 도박 누적 판수·승패·순손익, 반응속도·타자연습·단어퍼즐·국기퀴즈·밸런스게임 기록</td>
+                <td><code>pets.json</code>, <code>pet_items.json</code>, <code>pet_expeditions.json</code>, <code>duel_stats.json</code>, <code>gambling_stats.json</code>, <code>reaction_times.json</code>, <code>typing_ranking.json</code>, <code>word_puzzle_data.json</code>, <code>flag_quiz.json</code>, <code>balance_game_data.json</code></td>
+              </tr>
+              <tr>
+                <td><strong>프로필 · 칭호 · 출석 · 퀘스트</strong></td>
+                <td>이용자가 직접 설정한 커스텀 닉네임·상태 메시지·테두리 색상, 컨트리볼 아바타 조합(국가·표정·액세서리·배경·프레임)·코디 조각 및 생성된 아바타 이미지 캐시, 보유·장착 칭호·명패, 출석 날짜·연속 출석·한마디, 일일 퀘스트 진행도, 온보딩 안내 수신 여부, 하트 보상 수령 기록</td>
+                <td><code>profile_data.json</code>, <code>avatar_data.json</code>, <code>titles.json</code>, <code>attendance.json</code>, <code>daily_quests.json</code>, <code>onboarding.json</code>, <code>heart_rewards.json</code></td>
+              </tr>
+              <tr>
+                <td><strong>활동 통계 · 서버 관리 설정</strong></td>
+                <td>개인 전체 및 서버별 누적 채팅 횟수(메시지 내용 제외), 서버별 누적 음성 채널 체류 시간(초), 서버 내 경고 누적 수·기록, 서버별 주식 시세판·공지 채널 ID 및 메시지 ID, 서버별 채팅·음성 로그 채널 ID, 고정 메시지 설정</td>
+                <td><code>chat_count.json</code>, <code>guild_chat_count.json</code>, <code>voice_chat.json</code>, <code>warns.json</code>, <code>stock_channels.json</code>, <code>log_channels.json</code>, <code>fixed_messages.json</code></td>
+              </tr>
+              <tr>
+                <td><strong>공식 서포트 서버 전용 기능</strong></td>
+                <td>공식 서포트 서버 입장·퇴장 이벤트 처리(환영·작별 메시지, 자동 역할 부여, 알림 역할 버튼 토글, 서버 멤버·봇 수 집계) — 별도 파일에 개인 이력을 영구 저장하지 않습니다.</td>
+                <td>메모리 내 실시간 이벤트 처리</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="p3">
+        <h2>제3조 (채팅 메시지 원문 및 서버 로그 처리에 관한 특별 안내)</h2>
+        <ol>
+          <li><strong>채팅 원문 비저장 원칙:</strong> 단풍봇은 <code>on_message</code> 이벤트에서 채팅 순위(<code>/채팅순위</code>) 집계를 위해 <strong>사용자 ID와 서버 ID별 누적 횟수(+1)</strong>만 메모리에 집계 후 주기적으로 저장합니다. 파일 로깅 옵션(<code>ENABLE_MESSAGE_FILE_LOGS</code>)은 공개 운영 환경에서 <strong>기본 비활성화</strong>되어 있어 일반 채팅 메시지 원문을 서버 디스크에 저장하지 않습니다.</li>
+          <li><strong>서버 관리자의 로그 기능(<code>/로그 채팅</code>, <code>/로그 음성</code>):</strong> 서버 관리자가 해당 서버에 명시적으로 로그 채널을 설정한 경우에 한하여, 다음 이벤트가 실시간 중계됩니다.
+            <ul>
+              <li><code>/로그 채팅</code> 설정 서버: 메시지 삭제(<code>on_message_delete</code>) 또는 메시지 수정(<code>on_message_edit</code>) 발생 시 작성자 멘션, 채널, 메시지 ID 및 해당 삭제·수정 내용(최대 1,024자)이 <strong>해당 서버 관리자가 지정한 Discord 로그 채널로만 전송</strong>됩니다. 단풍봇 자체 데이터베이스나 디스크에는 메시지 원문을 보관하지 않습니다.</li>
+              <li><code>/로그 음성</code> 설정 서버: 음성 채널 입장·퇴장·이동 알림이 해당 서버 로그 채널로 전송되며, 음성 채널 머문 시간(초)만 <code>voice_chat.json</code>에 누적됩니다.</li>
+            </ul>
+          </li>
+          <li><strong>명령어 입력값의 일시 처리:</strong> <code>/번역</code>, <code>/마크_서버정보</code> 등 유틸리티 명령어 실행 시 이용자가 입력한 문장·조회 대상은 응답 생성을 위해서만 일시 처리되며, 별도로 영구 저장하지 않습니다.</li>
+        </ol>
+      </section>
+
+      <section id="p4">
+        <h2>제4조 (정보의 수집 방법)</h2>
+        <ul>
+          <li>이용자가 Discord 내에서 단풍봇의 슬래시 명령어(<code>/...</code>), 버튼, 드롭다운 메뉴 등을 직접 실행하는 과정에서 자동 수집</li>
+          <li>단풍봇이 참여 중인 서버에서 발생하는 Discord Gateway 이벤트(채팅 횟수 집계, 음성 채널 입·퇴장 시간 측정, 관리자가 설정한 로그 채널 중계, 서포트 서버 입·퇴장 환영 등)를 통한 수집</li>
+          <li>이용자가 <code>/커스텀프로필 설정</code>, <code>/칭호</code>, <code>/주식 알림</code>, <code>/출석</code> 등으로 직접 입력·선택하여 수집</li>
+        </ul>
+      </section>
+
+      <section id="p5">
+        <h2>제5조 (정보의 처리 및 이용 목적)</h2>
+        <ol>
+          <li>단풍거래소, 낚시, 단풍이 육성, 결투, 도박, 미니게임, 출석, 퀘스트, 프로필·아바타 등 핵심 게임·생활 기능 제공 및 상태 저장</li>
+          <li>서버별 및 전체 순위(돈순위, 주식 수익왕·흑우 랭킹, 낚시 순위, 단풍이·결투 순위, 출석·채팅·음성 순위 등) 산출</li>
+          <li>이용자가 직접 동의·설정한 알림(상장폐지 사전·확정 알림, 예측전 정산 결과 DM, 단풍이 탐험 도착 알림) 발송</li>
+          <li>낚시 매크로 방지(<code>엉킨 매듭 풀기</code>), 다계정 어뷰징·버그 악용 탐지, 서비스 안정성 유지 및 장애 복구</li>
+          <li>서버 관리자가 설정한 실시간 주식 시세판, 로그 채널, 경고 기록, 고정 메시지 등 서버 운영 편의 제공</li>
+        </ol>
+      </section>
+
+      <section id="p6">
+        <h2>제6조 (정보의 보유·이용 기간 및 자동 정리)</h2>
+        <ol>
+          <li><strong>보유 기간:</strong> 이용자의 게임·설정 데이터는 단풍봇 서비스가 제공되는 기간 동안 또는 이용자의 데이터 삭제 요청 시까지 보관됩니다.</li>
+          <li><strong>서버 퇴장 시 자동 정리:</strong> 단풍봇이 특정 서버에서 추방되거나 퇴장(<code>on_guild_remove</code>)하면 해당 서버의 실시간 주식 시세판 설정(<code>stock_channels.json</code>)과 고정 메시지 설정(<code>fixed_messages.json</code>)은 자동으로 삭제·정리됩니다. 또한 접근 불가 상태가 된 주식 시세 채널 설정도 자동 해제됩니다.</li>
+          <li><strong>단기·휘발성 데이터:</strong> 최근 상장폐지 청산 내역 및 예측전 최근 전적은 최대 5건까지만 유지되고 이전 기록은 자동 덮어쓰기 됩니다. 봇 재시작 또는 장 마감 시 정산되지 않은 예측전 대기 베팅은 원금 환불 후 즉시 삭제됩니다.</li>
+          <li><strong>서비스 종료 시:</strong> 단풍봇 서비스가 영구 종료되는 경우, 보관 중인 모든 이용자 데이터는 지체 없이 파기합니다.</li>
+        </ol>
+      </section>
+
+      <section id="p7">
+        <h2>제7조 (외부 서비스 연동 및 국외 전송 가능성 안내)</h2>
+        <p>단풍봇은 특정 기능을 실행할 때 아래의 외부 서비스 API와 통신합니다. 이 과정에서 해당 기능 요청에 필요한 최소 데이터(예: 번역할 문장, 마인크래프트 닉네임·서버 주소, Discord API 요청 데이터)가 해외에 위치한 각 제공사의 서버로 전송될 수 있습니다.</p>
+
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead>
+              <tr>
+                <th style="width:22%;">외부 서비스</th>
+                <th style="width:34%;">연동 기능</th>
+                <th style="width:44%;">전송·처리되는 정보</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Discord Inc.</strong></td>
+                <td>전체 봇 명령어, 메시지·임베드 전송, DM·채널 알림, 역할·로그 기능</td>
+                <td>Discord API 동작에 필요한 ID, 인터랙션 응답 및 임베드 콘텐츠</td>
+              </tr>
+              <tr>
+                <td><strong>Google Translate</strong></td>
+                <td><code>/번역</code> 텍스트 번역</td>
+                <td>이용자가 명령어에 직접 입력한 번역 대상 문장 및 대상 언어</td>
+              </tr>
+              <tr>
+                <td><strong>Mojang / MC-Heads / mcsrvstat</strong></td>
+                <td><code>/마크_서버정보</code> 등 마인크래프트 조회</td>
+                <td>이용자가 입력한 마인크래프트 서버 도메인 또는 게임 닉네임/UUID</td>
+              </tr>
+              <tr>
+                <td><strong>FlagCDN</strong></td>
+                <td><code>/국가맞추기</code> 국기 이미지 표시</td>
+                <td>국가 코드 기반 정적 국기 이미지 URL (이용자 개인정보 미전송)</td>
+              </tr>
+              <tr>
+                <td><strong>Koreanbots</strong><br /><span style="font-size:0.78rem; color:var(--text-muted);">(향후 정식 등록 시)</span></td>
+                <td>서버 수 통계 갱신 및 <code>/하트보상</code> 투표 확인</td>
+                <td>봇 참여 서버 수(비식별 통계), 하트 보상 확인 시 해당 이용자의 Discord User ID</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>각 외부 서비스의 데이터 처리에 대해서는 해당 제공사의 개인정보처리방침이 적용됩니다.</p>
+      </section>
+
+      <section id="p8">
+        <h2>제8조 (개인정보의 제3자 제공 및 처리 위탁 금지)</h2>
+        <p>운영자는 이용자의 정보를 영리 목적으로 판매, 대여하거나 제7조에 명시된 기능 수행 범위를 넘어 제3자에게 무단 제공·위탁하지 않습니다. 다만, 법령에 특별한 규정이 있거나 수사기관이 적법한 절차와 영장에 따라 요청하는 경우에 한하여 최소 범위 내에서 제공될 수 있습니다.</p>
+      </section>
+
+      <section id="p9">
+        <h2>제9조 (이용자의 권리 및 데이터 열람·정정·삭제 요청 방법)</h2>
+        <ol>
+          <li>이용자는 언제든지 본인의 Discord 계정에 연결된 단풍봇 데이터의 <strong>열람, 정정, 알림 수신 철회 및 전체 삭제(초기화)</strong>를 요청할 수 있습니다.</li>
+          <li><strong>직접 변경·철회 가능한 항목:</strong>
+            <ul>
+              <li>주식 상폐·예측전 알림 해제: <code>/주식 알림</code> → <code>🔕 전체 끄기</code></li>
+              <li>커스텀 프로필·칭호 변경: <code>/커스텀프로필 설정</code>, <code>/칭호 설정</code></li>
+              <li>서버 관리 설정 해제(서버 관리자): <code>/주식 채널해제</code>, <code>/고정메시지 해제</code>, <code>/로그</code> 재설정 또는 봇 추방</li>
+            </ul>
+          </li>
+          <li><strong>데이터 열람·전체 삭제 요청 절차:</strong>
+            <ul>
+              <li><a data-link="support" href="https://discord.gg/kFcyNQNSje">공식 서포트 서버</a> 문의 채널 또는 운영자 <strong>이상 (_i_sang)</strong>에게 <strong>본인의 Discord 사용자 ID</strong>와 요청 내용(예: 전체 데이터 삭제 요청)을 전달해 주세요.</li>
+              <li>운영자는 요청자가 해당 Discord 계정의 본인임을 확인한 뒤 <strong>지체 없이(원칙적으로 접수 후 7일 이내)</strong> 관련 모든 JSON 파일에서 해당 이용자 데이터를 영구 삭제하고 처리 결과를 안내합니다.</li>
+              <li>단, 악성 어뷰징·영구 차단 제재 이력 관리를 위해 최소한의 차단 식별자(User ID)는 서비스 보호 목적으로 별도 보관될 수 있습니다.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section id="p10">
+        <h2>제10조 (파기 절차·방법 및 안전성 확보 조치)</h2>
+        <ol>
+          <li><strong>파기 절차 및 방법:</strong> 보유 기간이 경과하거나 삭제 요청이 접수된 전자적 파일(JSON 데이터 및 캐시된 아바타 이미지)은 해당 키·레코드를 영구 삭제하고 저장소에 덮어쓰기(원자적 저장)하여 복구할 수 없는 방법으로 파기합니다.</li>
+          <li><strong>안전성 확보 조치:</strong>
+            <ul>
+              <li>인증 토큰 및 외부 API 키는 소스코드와 분리된 환경변수(<code>.env</code>)로 관리합니다.</li>
+              <li>일반 채팅 메시지 파일 로깅을 기본 비활성화하여 불필요한 대화 기록 축적을 원천 차단합니다.</li>
+              <li>데이터 저장 시 임시 파일 생성 후 원자적 교체(atomic replace)와 스레드 락을 적용하여 파일 손상을 방지합니다.</li>
+              <li>봇 호스팅 환경 및 데이터 저장소 접근 권한은 운영자 본인으로 엄격히 제한합니다.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section id="p11">
+        <h2>제11조 (아동의 개인정보 보호, 책임자 및 고지 의무)</h2>
+        <ol>
+          <li><strong>아동 보호 및 이용 연령:</strong> 단풍봇은 Discord 플랫폼 이용 연령 기준(대한민국 기준 만 14세 이상 또는 법정대리인 동의를 갖춘 Discord 이용자)을 따릅니다. 법정대리인의 동의 없이 만 14세 미만 아동의 정보가 처리된 사실을 알게 된 경우, 서포트 서버를 통해 요청하시면 지체 없이 해당 데이터를 파기합니다.</li>
+          <li><strong>개인정보 보호책임자 및 문의처:</strong>
+            <div class="legal-table-wrap">
+              <table class="legal-table">
+                <tbody>
+                  <tr>
+                    <th style="width:28%;">책임자 (운영자)</th>
+                    <td>이상 (Discord: <code>_i_sang</code>)</td>
+                  </tr>
+                  <tr>
+                    <th>공식 서포트 서버</th>
+                    <td><a data-link="support" href="https://discord.gg/kFcyNQNSje">https://discord.gg/kFcyNQNSje</a></td>
+                  </tr>
+                  <tr>
+                    <th>관련 문서</th>
+                    <td><a href="terms.html">단풍봇 이용약관 바로가기</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </li>
+          <li><strong>방침 변경에 대한 고지:</strong> 본 개인정보처리방침의 내용이 추가·삭제·수정되는 경우 시행일 최소 <strong>7일 전</strong>(수집 항목 확대 등 중요 변경 사항은 <strong>30일 전</strong>)부터 공식 서포트 서버 및 본 페이지를 통해 사전 공지합니다.</li>
+        </ol>
+        <h3>부칙</h3>
+        <p>본 개인정보처리방침은 <strong>2026년 12월 27일</strong>부터 시행합니다.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color:#f2f3f5;">단풍봇 (Danpung Bot)</strong> · team DanPung. 2023.04.20<br />
+          <span>운영: 이상 (_i_sang)</span>
+        </div>
+        <div class="footer-links">
+          <a data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+          <a data-link="koreanbots" href="#koreanbots-pending">Koreanbots</a>
+          <a href="terms.html">이용약관</a>
+          <a href="privacy.html">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="footer-sub">
+        <span>© team DanPung · Operated by 이상 (_i_sang)</span>
+        <span>단풍봇은 Discord Inc.와 제휴 관계가 없는 독립 디스코드 봇입니다.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>단풍봇 — 관리 · 게임 · 경제 디스코드 봇</title>
+  <meta name="description" content="서버 관리, 60초 실시간 주식(단풍거래소), 낚시 도감, 단풍이 육성과 결투, 미니게임까지 한 번에 지원하는 디스코드 봇 단풍봇입니다." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar" src="assets/img/logo.png" alt="단풍봇" />
+        <span>단풍봇</span>
+        <span class="app-badge">APP</span>
+      </a>
+
+      <nav class="nav-links" aria-label="메뉴">
+        <a href="index.html#features" class="active">주 기능</a>
+        <a href="index.html#preview">미리보기</a>
+        <a href="index.html#updates">공지·패치</a>
+        <a href="index.html#commands">명령어</a>
+        <a href="terms.html" class="">이용약관</a>
+        <a href="privacy.html" class="">개인정보처리방침</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-outline" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" data-link="invite" href="#invite-pending">봇 초대 <span class="btn-tag">준비 중</span></a>
+      </div>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="index.html#features">주 기능</a>
+        <a href="index.html#preview">실제 동작 미리보기</a>
+        <a href="index.html#updates">최근 공지 · 최근 패치</a>
+        <a href="index.html#commands">명령어 목록</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <a class="btn btn-outline" style="flex:1;" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" style="flex:1;" data-link="invite" href="#invite-pending">봇 초대 <span class="btn-tag">준비 중</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 상단 소개 -->
+    <section class="intro-section">
+      <div class="container intro-grid">
+        <div>
+          <div class="intro-title-row">
+            <h1>단풍봇</h1>
+            <span class="app-badge">APP</span>
+          </div>
+          <p class="intro-lead">관리는 효율적이게, 채팅방은 단풍봇답게 재미있게</p>
+          <p class="intro-desc">
+            메시지 청소·경고·로그 같은 서버 관리 기능부터 60초마다 움직이는 실시간 주식(단풍거래소),
+            9개국 물고기 도감, 단풍이 육성과 결투, 일상 미니게임까지 한 봇에 담아 두었습니다.
+            현재 새 봇 계정으로 재배포를 준비하고 있습니다.
+          </p>
+
+          <div class="intro-actions">
+            <a class="btn btn-maple" data-link="invite" href="#invite-pending">디스코드에 초대하기 <span class="btn-tag">준비 중</span></a>
+            <a class="btn btn-blurple" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+            <a class="btn btn-secondary" href="#commands">명령어 보기</a>
+          </div>
+
+          <div class="intro-meta">
+            <span>team DanPung · 2023.04.20</span>
+            <span>운영: 이상 (_i_sang)</span>
+            <span>전역 슬래시 명령어 63개</span>
+          </div>
+        </div>
+
+        <div class="intro-mascot">
+          <img src="assets/img/hero.png" alt="단풍이 일러스트" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 주 기능들 (기존 웹 구조 계승 · 플랫 리스트 행) -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>주 기능들</h2>
+          <p class="section-note">서버 관리 · 경제 · 게임 · 프로필과 유틸리티</p>
+        </div>
+
+        <div class="feature-rows">
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">📈</div>
+            <div class="feature-label">
+              경제
+              <span>주식 · 도박 · 예측전</span>
+            </div>
+            <div class="feature-text">
+              <p>
+                출석·퀘스트·낚시·미니게임으로 모은 골드를 60초마다 갱신되는 8개 업종 25개 종목 가상 주식(단풍거래소)이나
+                다음 턴 평균 예측전, 블랙잭·홀짝·슬롯머신으로 굴릴 수 있습니다. 세후 손익·본전가(BEP) 계산, 차트 평단가선,
+                대주주 배당과 상장폐지 사전·확정 알림을 지원합니다.
+              </p>
+              <div class="feature-cmds">
+                <code>/주식 시세</code> <code>/주식 매수</code> <code>/주식 매도</code> <code>/주식 포트폴리오</code>
+                <code>/주식 차트</code> <code>/주식 알림</code> <code>/주식 대주주</code> <code>/블랙잭</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">🎮</div>
+            <div class="feature-label">
+              게임 · 육성
+              <span>낚시 · 단풍이 · 파티게임</span>
+            </div>
+            <div class="feature-text">
+              <p>
+                9개국 425종(일반 416·희귀 9) 물고기 도감과 30분 어장 핫타임, 기분이 변하는 단풍이 키우기·탐험·+15강화·1:1 결투를
+                제공합니다. 220개 이상 문항의 밸런스게임, 단어퍼즐, 국가맞추기, 반응속도, 타자연습, 해적룰렛도 바로 즐길 수 있습니다.
+              </p>
+              <div class="feature-cmds">
+                <code>/낚시</code> <code>/물고기도감</code> <code>/낚시환경</code> <code>/단풍이 키우기</code>
+                <code>/단풍이 탐험</code> <code>/단풍이 강화</code> <code>/결투</code> <code>/밸런스게임</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">🛡️</div>
+            <div class="feature-label">
+              서버 관리
+              <span>로그 · 경고 · 고정메시지</span>
+            </div>
+            <div class="feature-text">
+              <p>
+                메시지 청소, 채널 슬로우모드, 멤버 경고 지급·차감·기록·순위를 지원합니다.
+                채팅 삭제·수정 및 음성 입·퇴장 로그 채널, 자동 갱신 고정 메시지, 실시간 주식 시세판 채널 연동과 관리자 경제 통계를 설정할 수 있습니다.
+              </p>
+              <div class="feature-cmds">
+                <code>/청소</code> <code>/슬로우모드</code> <code>/경고 지급</code> <code>/로그 채팅</code>
+                <code>/로그 음성</code> <code>/고정메시지 설정</code> <code>/주식 채널설정</code> <code>/경제통계</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">🪪</div>
+            <div class="feature-label">
+              프로필 · 유틸
+              <span>아바타 · 칭호 · 일상 도구</span>
+            </div>
+            <div class="feature-text">
+              <p>
+                25개국 컨트리볼·표정·액세서리·배경·프레임을 조합하는 7슬롯 아바타 드레스룸과 자격 해금 칭호를 지원합니다.
+                출석·일일 퀘스트, 채팅·음성 순위, 번역, 마인크래프트 서버 정보 조회까지 함께 쓸 수 있습니다.
+              </p>
+              <div class="feature-cmds">
+                <code>/커스텀프로필 조회</code> <code>/커스텀프로필 아바타</code> <code>/칭호 상점</code>
+                <code>/출석</code> <code>/퀘스트</code> <code>/번역</code> <code>/마크_서버정보</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 실제 동작 미리보기 (실제 Discord 출력 구조와 컴포넌트 1:1 재현) -->
+    <section id="preview" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>실제 동작 미리보기</h2>
+          <p class="section-note">실제 봇 코드의 임베드·텍스트·버튼 구성 그대로 옮겼습니다. 왼쪽 채널을 바꿔가며 버튼을 눌러보세요.</p>
+        </div>
+
+        <div class="discord-client">
+          <aside class="dc-sidebar" aria-label="미리보기 채널">
+            <div class="dc-guild-bar">
+              <span>단풍봇 테스트 서버</span>
+            </div>
+            <div class="dc-cat-label">채널 미리보기</div>
+            <div class="dc-ch-list">
+              <button type="button" class="dc-ch-btn active" data-channel="board" data-title="# 단풍거래소-시세판" data-topic="1번 메시지(텍스트 시세판) + 2번 메시지(뉴스 전광판 임베드 · 예측전 버튼)">
+                <span class="dc-ch-hash">#</span> 단풍거래소-시세판
+              </button>
+              <button type="button" class="dc-ch-btn" data-channel="portfolio" data-title="# 포트폴리오" data-topic="/주식 포트폴리오 — 세후 손익·본전가 + 종목 Select + 원클릭 매도">
+                <span class="dc-ch-hash">#</span> 포트폴리오
+              </button>
+              <button type="button" class="dc-ch-btn" data-channel="fishing" data-title="# 낚시" data-topic="/낚시 — 대어·희귀 입질 시 5초 챔질 타이밍 버튼">
+                <span class="dc-ch-hash">#</span> 낚시
+              </button>
+              <button type="button" class="dc-ch-btn" data-channel="pet" data-title="# 단풍이" data-topic="/단풍이 정보 — 레벨·전투력·성격·기분·스탯·전적·탐험·보유 아이템">
+                <span class="dc-ch-hash">#</span> 단풍이
+              </button>
+              <button type="button" class="dc-ch-btn" data-channel="blackjack" data-title="# 블랙잭" data-topic="/블랙잭 — 황저씨와 1:1 대결 (히트·스탠드·더블다운·서렌더)">
+                <span class="dc-ch-hash">#</span> 블랙잭
+              </button>
+              <button type="button" class="dc-ch-btn" data-channel="profile" data-title="# 커스텀프로필" data-topic="/커스텀프로필 조회 — 자산·단풍이·도감·컨트리볼 아바타 썸네일">
+                <span class="dc-ch-hash">#</span> 커스텀프로필
+              </button>
+            </div>
+            <div class="dc-user-bar">
+              <img src="assets/img/logo.png" alt="단풍봇" />
+              <div>
+                <div class="uname">단풍봇</div>
+                <div class="ustatus">/도움말</div>
+              </div>
+            </div>
+          </aside>
+
+          <div class="dc-main">
+            <div class="dc-topbar">
+              <span id="dcTopName" class="dc-topbar-name"># 단풍거래소-시세판</span>
+              <span class="dc-topbar-sep"></span>
+              <span id="dcTopTopic" class="dc-topbar-topic">1번 메시지(텍스트 시세판) + 2번 메시지(뉴스 전광판 임베드 · 예측전 버튼)</span>
+            </div>
+
+            <div class="dc-messages">
+              <!-- 1. 실시간 시세판 (실제 코드: 1번은 일반 텍스트 content=, 2번은 뉴스 전광판 Embed + 버튼 2개) -->
+              <div id="pane-board" class="dc-pane active">
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div class="dc-plain-text">
+                      🟢 <strong>장 운영 중</strong><br /><br />
+                      <strong>[IT·반도체]</strong> (<code>+4.12%</code>)<br />
+                      📈 도담반도체: 142.8G (+6.42% (↑8.62))<br />
+                      <strong>[엔터·게임]</strong> (<code>+8.75%</code>)<br />
+                      📈 단풍엔터테이먼트: 218.5G (+12.10% (↑23.58))<br />
+                      <strong>[바이오]</strong> (<code>-6.30%</code>)<br />
+                      📉 지원의학: 9.4G (-14.55% (↓1.60)) ⚠️관리(2/3)<br />
+                      <strong>[금융]</strong> (<code>-0.35%</code>)<br />
+                      📉 HJ손해보험: 89.2G (-0.35% (↓0.31))<br /><br />
+                      📈 주가 평균: 114.98G (2.78% (↑3.11))<br />
+                      ⏰ 갱신: <span class="dc-ts-chip" id="demoNowTs">12:15:00</span> · 다음 턴: <span class="dc-ts-chip" id="demoNextTs">12:16:00</span>
+                      <span class="dc-subtext">개장 09:00~01:00(KST) · 매수 1.5% / 매도 5.5% · 뉴스·속보는 아래 전광판 참고</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div class="dc-embed c-green">
+                      <div class="dc-embed-title">📰 단풍거래소 뉴스 전광판</div>
+                      <div class="dc-embed-desc">
+                        <strong>🔥 [특급]</strong> 단풍엔터테이먼트 신작 게임 동시접속자 신기록 경신! 주가 폭등! (<code>여파 1턴 남음</code>)<br />
+                        <strong>⏳ [예고]</strong> 도담반도체 차세대 칩 수율 발표 임박! (<code>다음 턴 결과 발표!</code>)
+                      </div>
+                      <div class="dc-fields">
+                        <div>
+                          <div class="dc-field-name">🎲 다음 턴 평균 예측전</div>
+                          <div class="dc-field-val">
+                            활성 종목 평균 등락률 상승/하락 예측 · <code>100~1,000G</code> · 적중 <strong>1.85배</strong> (무승부 ±0.10% 환불)
+                            <span class="dc-subtext">직전 결과: 📈 평균 상승 (+1.18%) · 참여 4명 (적중 3 · 무승부 0)</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="dc-embed-footer">⏳ 예고 종목이 있습니다! /주식 찌라시로 발표 결과를 미리 엿볼 수 있어요 · 변동 시에만 자동 갱신</div>
+                    </div>
+
+                    <div class="dc-components">
+                      <div class="dc-btn-row">
+                        <button type="button" id="demoPredJoin" class="dc-btn primary">🎲 다음 턴 예측전 참여</button>
+                        <button type="button" id="demoPredStats" class="dc-btn secondary">📊 규칙·내 기록</button>
+                      </div>
+                    </div>
+                    <div id="demoPredOut" class="dc-ephemeral" hidden></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. /주식 포트폴리오 (실제 코드: 썸네일 없음, Select + 4버튼) -->
+              <div id="pane-portfolio" class="dc-pane">
+                <div class="dc-slash-header">
+                  <span class="dc-slash-header-inner">
+                    <span class="dc-mini-avatar">이</span>
+                    <strong style="color:#dbdee1;">이상</strong>님이 <span class="dc-slash-cmd">/주식 포트폴리오</span> 사용
+                  </span>
+                </div>
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div class="dc-embed c-red">
+                      <div class="dc-embed-title">이상님의 주식 포트폴리오</div>
+                      <div class="dc-embed-desc">
+                        👉 🔺 👑 <strong>단풍엔터테이먼트</strong> <code>엔터·게임</code> 200주 📰
+                        <span class="dc-subtext">평단 165.00G ➔ 현재 218.50G · 본전(BEP) <strong>172.77G</strong></span>
+                        <span class="dc-subtext">평가 43,700.00G | <strong>세후 예상 41,733.50G (+8,733.50G / +26.5%)</strong></span><br />
+                        🔻 <strong>지원의학</strong> <code>바이오</code> 50주 ⚠️관리(2/3)
+                        <span class="dc-subtext">평단 18.00G ➔ 현재 9.40G · 본전(BEP) <strong>19.05G</strong></span>
+                        <span class="dc-subtext">평가 470.00G | <strong>세후 예상 444.15G (-455.85G / -50.7%)</strong></span><br />
+                        ------------------------<br />
+                        💰 총 평가금액: <strong>44,170.00G</strong> (매수원금 33,900.00G · 세전 +10,270.00G / +30.3%)<br />
+                        💵 <strong>세후 예상 실수령: 42,177.65G (+8,277.65G / +24.42%)</strong><br />
+                        🧾 누적 실현 손익: <strong>+14,250.00G</strong>
+                        <span class="dc-subtext">🔔 상폐 알림: DM(사전+확정) · 예측 결과 DM: DM 켜짐 · 다음 턴: <span class="dc-ts-chip">12:16:00</span></span>
+                      </div>
+                    </div>
+
+                    <div class="dc-components">
+                      <select id="demoPfSelect" class="dc-select" aria-label="보유 종목 선택">
+                        <option value="단풍엔터테이먼트">단풍엔터테이먼트 (200주) — 현재 218.50G · 세후 +26.5%</option>
+                        <option value="지원의학">지원의학 (50주) — 현재 9.40G · 세후 -50.7%</option>
+                      </select>
+                      <div class="dc-btn-row">
+                        <button type="button" class="dc-btn primary" data-pf-action="half">📉 50% 매도</button>
+                        <button type="button" class="dc-btn danger" data-pf-action="all">💰 전량 매도</button>
+                        <button type="button" class="dc-btn secondary" data-pf-action="chart">📈 차트 보기</button>
+                        <button type="button" class="dc-btn secondary" data-pf-action="refresh">🔄 새로고침</button>
+                      </div>
+                    </div>
+                    <div id="demoPfOut" class="dc-ephemeral" hidden></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. /낚시 (실제 코드: 거센 입질 임베드 + 초록색 챔질! 버튼 1개) -->
+              <div id="pane-fishing" class="dc-pane">
+                <div class="dc-slash-header">
+                  <span class="dc-slash-header-inner">
+                    <span class="dc-mini-avatar">이</span>
+                    <strong style="color:#dbdee1;">이상</strong>님이 <span class="dc-slash-cmd">/낚시</span> 사용
+                  </span>
+                </div>
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div id="demoFishEmbed" class="dc-embed c-orange">
+                      <div class="dc-embed-title">🌊 거센 입질이 왔습니다!!</div>
+                      <div class="dc-embed-desc">
+                        🐋 <strong>거대한 대어</strong>가 수면을 세차게 흔듭니다!!<br /><br />
+                        ⏱️ <strong>5초 안에 아래 <code>[🎣 챔질!]</code> 버튼을 눌러 끌어올리세요!</strong>
+                        <span class="dc-subtext">타이밍 성공 시 보상 +15% · 크기 +5% 보너스!</span>
+                      </div>
+                      <div class="dc-embed-footer">💡 팁: 낚시환경에서 핫타임 국가를 확인해 보세요.</div>
+                    </div>
+
+                    <div class="dc-components">
+                      <div class="dc-btn-row">
+                        <button type="button" id="demoHookBtn" class="dc-btn success">🎣 챔질!</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. /단풍이 정보 (실제 코드: 3인라인 필드 HP/공격력/방어력 + 전적/탐험/아이템 + 이름 짓기 버튼 1개) -->
+              <div id="pane-pet" class="dc-pane">
+                <div class="dc-slash-header">
+                  <span class="dc-slash-header-inner">
+                    <span class="dc-mini-avatar">이</span>
+                    <strong style="color:#dbdee1;">이상</strong>님이 <span class="dc-slash-cmd">/단풍이 정보</span> 사용
+                  </span>
+                </div>
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div class="dc-embed c-green">
+                      <div class="dc-embed-title">이상의 🍁 단풍이 (+11강) 프로필</div>
+                      <div class="dc-embed-desc">
+                        레벨: <strong>28</strong> (760/1120 경험치) · 전투력: <code>1,482.5</code><br />
+                        🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 67.9%<br />
+                        🏷️ 성격: 🔥 <code>열정적인</code> — <em>강화와 대결에서 쉽게 물러서지 않는 성격</em><br />
+                        💚 기분: <strong>😄 매우 좋음 (92/100)</strong> (대성공 <code>22%</code> · 낙엽 줍줍 <code>25%</code>)
+                      </div>
+                      <div class="dc-fields inline-3">
+                        <div>
+                          <div class="dc-field-name">HP</div>
+                          <div class="dc-field-val">680</div>
+                        </div>
+                        <div>
+                          <div class="dc-field-name">공격력</div>
+                          <div class="dc-field-val">146</div>
+                        </div>
+                        <div>
+                          <div class="dc-field-name">방어력</div>
+                          <div class="dc-field-val">98</div>
+                        </div>
+                      </div>
+                      <div class="dc-fields">
+                        <div>
+                          <div class="dc-field-name">⚔️ 단풍이 대결 공식 전적</div>
+                          <div class="dc-field-val">
+                            18승 6패 (75.0%) · 점수 <code>1,240점</code><br />
+                            🔥 현재 4연승 (최고 6연승) · 판돈 +12,400G
+                          </div>
+                        </div>
+                        <div>
+                          <div class="dc-field-name">🧭 탐험 상태</div>
+                          <div class="dc-field-val">대기 중 (<code>/단풍이 탐험</code>으로 파견 가능)</div>
+                        </div>
+                        <div>
+                          <div class="dc-field-name">🎒 보유 아이템</div>
+                          <div class="dc-field-val">
+                            🧪 영양제: 2개 · 🌱 고급 비료: 1회<br />
+                            ⚡ 전투 물약: 3회 · 🛡️ 강화 보호권: 1개
+                          </div>
+                        </div>
+                      </div>
+                      <div class="dc-embed-footer">최초 1회 무료로 고유 이름을 지어줄 수 있어요!</div>
+                    </div>
+
+                    <div class="dc-components">
+                      <div class="dc-btn-row">
+                        <button type="button" id="demoPetRenameBtn" class="dc-btn success">✏️ 이름 짓기 (최초 무료)</button>
+                      </div>
+                    </div>
+                    <div id="demoPetOut" class="dc-ephemeral" hidden></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5. /블랙잭 (실제 코드: 황저씨/유저 2필드 + 4개 버튼 전부 정확히 배치) -->
+              <div id="pane-blackjack" class="dc-pane">
+                <div class="dc-slash-header">
+                  <span class="dc-slash-header-inner">
+                    <span class="dc-mini-avatar">이</span>
+                    <strong style="color:#dbdee1;">이상</strong>님이 <span class="dc-slash-cmd">/블랙잭</span> 사용
+                  </span>
+                </div>
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div class="dc-embed c-blurple">
+                      <div class="dc-embed-title">🃏 블랙잭 (판돈 1,000G)</div>
+                      <div class="dc-embed-desc">
+                        황저씨: &ldquo;자, 패 돌려볼까. 이번 판은 어떨지 보자고.&rdquo;
+                        <span class="dc-subtext">1덱 · 딜러 S17 · 블랙잭 3:2 · 시간 초과 시 자동 스탠드</span>
+                      </div>
+                      <div class="dc-fields">
+                        <div>
+                          <div class="dc-field-name">🕵️ 황저씨 (10 + ?)</div>
+                          <div class="dc-field-val"><code>♠K</code> &nbsp;<code>🂠 ?</code></div>
+                        </div>
+                        <div>
+                          <div class="dc-field-name">🙋 이상 (11)</div>
+                          <div class="dc-field-val"><code>♥9</code> &nbsp;<code>♦2</code></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="dc-components">
+                      <div class="dc-btn-row">
+                        <button type="button" class="dc-btn primary" data-bj="hit">🃏 히트 (Hit)</button>
+                        <button type="button" class="dc-btn success" data-bj="stand">✋ 스탠드 (Stand)</button>
+                        <button type="button" class="dc-btn danger" data-bj="double">🔥 더블다운 (2배)</button>
+                        <button type="button" class="dc-btn secondary" data-bj="surrender">🏳️ 서렌더 (포기)</button>
+                      </div>
+                    </div>
+                    <div id="demoBjOut" class="dc-ephemeral" hidden></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 6. /커스텀프로필 조회 (실제 코드: 우측 80x80 컨트리볼 썸네일만 있고 버튼 없음) -->
+              <div id="pane-profile" class="dc-pane">
+                <div class="dc-slash-header">
+                  <span class="dc-slash-header-inner">
+                    <span class="dc-mini-avatar">이</span>
+                    <strong style="color:#dbdee1;">이상</strong>님이 <span class="dc-slash-cmd">/커스텀프로필 조회</span> 사용
+                  </span>
+                </div>
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div class="dc-embed c-teal">
+                      <div class="dc-embed-grid">
+                        <div class="dc-embed-main">
+                          <div class="dc-embed-title">🍁 [단풍엔터테이먼트 대주주] 이상님의 프로필 카드</div>
+                          <div class="dc-embed-desc">
+                            <strong>상태 메시지:</strong> 단풍봇 리뉴얼 준비 중<br />
+                            <strong>현재 상태:</strong> 온라인 · <strong>기분:</strong> 평온<br />
+                            <strong>성별:</strong> 선택 안함 · <strong>생일:</strong> 설정 안함 · <strong>취미:</strong> 코딩
+                          </div>
+                        </div>
+                        <img class="dc-embed-thumb" src="assets/img/cb_avatar.png" alt="컨트리볼 아바타 썸네일" />
+                      </div>
+                      <div class="dc-fields">
+                        <div>
+                          <div class="dc-field-name">💰 자산 · 단풍거래소</div>
+                          <div class="dc-field-val">
+                            • 현금: <strong>68,400G</strong> · 주식(2종목): <strong>44,170G</strong><br />
+                            • 총 추정 자산: <code>112,570G</code><br />
+                            • 👑 대주주: <strong>1종목</strong> · 실현손익: <code>+14,250G</code>
+                          </div>
+                        </div>
+                        <div>
+                          <div class="dc-field-name">🍁 단풍이 · 공식 결투</div>
+                          <div class="dc-field-val">
+                            • 단풍이: <code>단풍이</code> · Lv.<strong>28</strong> (<strong>+11강</strong>)<br />
+                            • 결투 전적: 12승 5패 · 점수 <code>1,150점</code>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="dc-embed-footer">/커스텀프로필 설정 · /커스텀프로필 아바타 · /칭호 설정으로 꾸밀 수 있습니다.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 최근 공지 & 최근 패치 (기존 웹 구조 반영) -->
+    <section id="updates" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>최근 공지 &amp; 패치</h2>
+          <p class="section-note">자세한 공지와 패치 노트는 <a data-link="support" href="https://discord.gg/kFcyNQNSje">공식 서포트 서버</a>에 올라옵니다.</p>
+        </div>
+
+        <div class="board-grid">
+          <div class="board-panel">
+            <div class="board-panel-head">
+              <span>최근 공지</span>
+              <a data-link="support" href="https://discord.gg/kFcyNQNSje" style="font-size:0.8rem; font-weight:600;">서포트 서버 →</a>
+            </div>
+            <div class="board-panel-body">
+              <div class="notice-item">
+                <div class="notice-meta">
+                  <span class="notice-badge">공지</span>
+                  <span>2026.12.27</span>
+                  <span>작성: 이상 (_i_sang)</span>
+                </div>
+                <h3 class="notice-title">단풍봇 운영 인수인계 및 새 봇 계정 재출시 안내</h3>
+                <p class="notice-body">
+                  기존 관리자 상추님의 개인 사정으로 중단되어 있던 단풍봇 운영을 당분간 <strong>이상(_i_sang)</strong>이 이어받게 되었습니다.
+                  소스코드는 모두 인계받았으나 기존 사용자 데이터는 인계받지 못해 기존 기록(주식, 잔액, 낚시 레벨 등)은 초기화됩니다.
+                  새 봇 계정으로 재배포 준비가 끝나는 대로 서포트 서버와 이 페이지에 초대 링크를 안내하겠습니다.
+                </p>
+              </div>
+              <div class="notice-item">
+                <div class="notice-meta">
+                  <span class="notice-badge">안내</span>
+                  <span>2026.12.27</span>
+                </div>
+                <h3 class="notice-title">이용약관 및 개인정보처리방침 제정</h3>
+                <p class="notice-body">
+                  재출시에 맞춰 실제 봇 동작과 저장 항목을 반영한 <a href="terms.html">이용약관</a>과 <a href="privacy.html">개인정보처리방침</a>을 공개했습니다.
+                  일반 채팅 메시지 원문은 서버 디스크에 저장하지 않으며, 데이터 삭제는 서포트 서버에서 언제든 요청하실 수 있습니다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="board-panel">
+            <div class="board-panel-head">
+              <span>최근 패치</span>
+              <span style="font-size:0.78rem; color:var(--text-muted); font-weight:600;">리뉴얼 반영 내역</span>
+            </div>
+            <div class="board-panel-body">
+              <ul class="patch-list">
+                <li>
+                  <span class="patch-ver">v22</span>
+                  서포트 서버 전용 환영·퇴장 메시지, 자동 역할 부여, 영구 알림 역할 버튼(<code>/역할패널</code>) 통합
+                </li>
+                <li>
+                  <span class="patch-ver">v21</span>
+                  <code>/주식 알림</code> 신설(상폐 사전·확정 알림 &amp; 예측전 결과 DM 연동), 포트폴리오 세후 손익·본전가·원클릭 매도,
+                  차트 내 평단가선·10G선, 다음 턴 시각 표시 및 단일 진입형 소액 예측전 추가
+                </li>
+                <li>
+                  <span class="patch-ver">v20</span>
+                  낚시 30분 어장 핫타임·대어 5초 챔질·매크로 방지(<code>엉킨 매듭 풀기</code>) 및 보상 밸런스 정비,
+                  단풍이 대결·탐험·강화 기분 시스템 연동
+                </li>
+                <li>
+                  <span class="patch-ver">v19</span>
+                  실시간 시세판과 전용 뉴스 전광판 분리(7종 뉴스 엔진), 대주주 매도세 우대·01:00 배당 및 <code>/도움말</code> 가이드 개편
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 명령어들 (컴팩트 리스트형) -->
+    <section id="commands" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>명령어들</h2>
+          <p class="section-note">봇 내 <code>/도움말</code>에 등록된 주요 명령어 목록입니다.</p>
+        </div>
+
+        <div class="cmd-toolbar">
+          <input type="search" id="cmdSearch" class="cmd-search" placeholder="명령어 또는 기능 검색 (예: 주식, 알림, 낚시, 경고, 로그)" aria-label="명령어 검색" />
+          <span id="cmdCount" style="font-size:0.83rem; color:var(--text-muted); font-weight:600;"></span>
+        </div>
+
+        <div id="cmdTabs" class="cmd-tabs" role="tablist" aria-label="명령어 카테고리"></div>
+        <div id="cmdList" class="cmd-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color:#f2f3f5;">단풍봇 (Danpung Bot)</strong> · team DanPung. 2023.04.20<br />
+          <span>운영: 이상 (_i_sang)</span>
+        </div>
+        <div class="footer-links">
+          <a data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+          <a data-link="koreanbots" href="#koreanbots-pending">Koreanbots</a>
+          <a href="terms.html">이용약관</a>
+          <a href="privacy.html">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="footer-sub">
+        <span>© team DanPung · Operated by 이상 (_i_sang)</span>
+        <span>단풍봇은 Discord Inc.와 제휴 관계가 없는 독립 디스코드 봇입니다.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/commands_data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
