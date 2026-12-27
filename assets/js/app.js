@@ -260,7 +260,7 @@ window.SITE_CONFIG = {
         bjOut.hidden = false;
         const map = {
           hit: "🃏 <strong>히트 (Hit):</strong> 카드를 1장 더 받습니다. 합계가 21을 넘으면 버스트(패배)로 즉시 종료됩니다.",
-          stand: "✋ <strong>스탠드 (Stand):</strong> 현재 패(11)를 유지하고 황저씨(딜러 S17 규칙)의 차례로 넘깁니다.",
+          stand: "✋ <strong>스탠드 (Stand):</strong> 현재 패(11)를 유지하고 마스터(딜러 S17 규칙)의 차례로 넘깁니다.",
           double: "🔥 <strong>더블다운 (2배):</strong> 첫 턴에만 가능하며 판돈 1,000G를 추가 차감하고 딱 1장만 더 받은 뒤 자동 스탠드합니다.",
           surrender: "🏳️ <strong>서렌더 (포기):</strong> 첫 턴에 패배를 인정하고 판돈의 절반(500G)을 돌려받습니다.",
         };
