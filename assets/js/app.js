@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   botName: "단풍봇",
   operatorName: "이상 (_i_sang)",
   supportServerUrl: "https://discord.gg/kFcyNQNSje",
-  botInviteUrl: "",
+  botInviteUrl: "https://discord.com/oauth2/authorize?client_id=1585676651394760877",
   koreanbotsUrl: "",
 };
 
