@@ -47,7 +47,7 @@
       </div>
       <div style="display:flex; gap:8px;">
         <a class="btn btn-outline" style="flex:1;" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
-        <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">봇 초대</a>
+        <a class="btn btn-maple" style="flex:1;" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">봇 초대</a>
       </div>
     </div>
   </header>
@@ -131,7 +131,7 @@
               </tr>
               <tr>
                 <td><strong>프로필 · 칭호 · 출석 · 퀘스트</strong></td>
-                <td>이용자가 직접 설정한 커스텀 닉네임·상태 메시지·테두리 색상, 컨트리볼 아바타 조합(국가·표정·액세서리·배경·프레임)·코디 조각 및 생성된 아바타 이미지 캐시, 보유·장착 칭호·명패, 출석 날짜·연속 출석·한마디, 일일 퀘스트 진행도, 온보딩 안내 수신 여부, 하트 보상 수령 기록</td>
+                <td>이용자가 직접 설정한 커스텀 닉네임·상태 메시지·테두리 색상, 컨트리볼 아바타 조합(국가·표정·액세서리·배경·프레임)·코디 조각 및 생성된 아바타 이미지 캐시, 보유·장착 칭호·명패, 전역 및 서버별 출석 날짜·연속 출석·누적 출석일·한마디, 일일 퀘스트 진행도, 온보딩 안내 수신 여부, 하트 보상 수령 기록</td>
                 <td><code>profile_data.json</code>, <code>avatar_data.json</code>, <code>titles.json</code>, <code>attendance.json</code>, <code>daily_quests.json</code>, <code>onboarding.json</code>, <code>heart_rewards.json</code></td>
               </tr>
               <tr>
@@ -187,7 +187,7 @@
         <h2>제6조 (정보의 보유·이용 기간 및 자동 정리)</h2>
         <ol>
           <li><strong>보유 기간:</strong> 이용자의 게임·설정 데이터는 단풍봇 서비스가 제공되는 기간 동안 또는 이용자의 데이터 삭제 요청 시까지 보관됩니다.</li>
-          <li><strong>서버 퇴장 시 자동 정리:</strong> 단풍봇이 특정 서버에서 추방되거나 퇴장(<code>on_guild_remove</code>)하면 해당 서버의 실시간 주식 시세판 설정(<code>stock_channels.json</code>)과 고정 메시지 설정(<code>fixed_messages.json</code>)은 자동으로 삭제·정리됩니다. 또한 접근 불가 상태가 된 주식 시세 채널 설정도 자동 해제됩니다.</li>
+          <li><strong>서버 퇴장 시 자동 정리:</strong> 단풍봇이 특정 서버에서 추방되거나 퇴장(<code>on_guild_remove</code>)하면 해당 서버의 실시간 주식 시세판 설정(<code>stock_channels.json</code>), 고정 메시지 설정(<code>fixed_messages.json</code>), 서버별 기능·채널 설정(<code>guild_settings.json</code>)은 자동으로 삭제·정리됩니다. 또한 접근 불가 상태가 된 주식 시세 채널 설정도 자동 해제됩니다.</li>
           <li><strong>단기·휘발성 데이터:</strong> 최근 상장폐지 청산 내역 및 예측전 최근 전적은 최대 5건까지만 유지되고 이전 기록은 자동 덮어쓰기 됩니다. 봇 재시작 또는 장 마감 시 정산되지 않은 예측전 대기 베팅은 원금 환불 후 즉시 삭제됩니다.</li>
           <li><strong>서비스 종료 시:</strong> 단풍봇 서비스가 영구 종료되는 경우, 보관 중인 모든 이용자 데이터는 지체 없이 파기합니다.</li>
         </ol>
