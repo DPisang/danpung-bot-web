@@ -414,7 +414,7 @@ window.SITE_CONFIG = {
           <strong>📖 물고기 도감</strong><br/>
           • 일반 어종: <code>94/416종</code> · 희귀 어종: <code>2/9종</code> · 국가 완전정복: <code>1/9국</code>
         </div>
-        <div class="dc-ephemeral-foot">나에게만 보임 · 더 자세한 기록: /낚시도감 · /낚시순위</div>
+        <div class="dc-ephemeral-foot">나에게만 보임 · 더 자세한 기록: /물고기도감 · /낚시순위</div>
       `,
       mini: `
         <div><strong>🎮 [단풍엔터테이먼트 대주주] 이상님의 미니게임 전적</strong></div>
