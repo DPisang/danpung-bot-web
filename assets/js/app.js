@@ -268,6 +268,181 @@ window.SITE_CONFIG = {
       });
     });
 
+
+    // 6) 상식 퀴즈 인터랙티브 데모
+    const quizEmbedEl = document.getElementById("demoQuizEmbed");
+    const quizChoicesEl = document.getElementById("demoQuizChoices");
+    const quizHintBtn = document.getElementById("demoQuizHintBtn");
+    const quizNextBtn = document.getElementById("demoQuizNextBtn");
+    const quizOut = document.getElementById("demoQuizOut");
+
+    if (quizEmbedEl && quizChoicesEl && quizHintBtn && quizNextBtn) {
+      const demoQuizzes = [
+        {
+          cat: "🌍 지리 · 역사",
+          diff: "🟡 보통 (기본 70G)",
+          q: "지중해와 홍해를 연결해 유럽과 아시아 항로를 크게 단축한 운하는?",
+          choices: ["파나마 운하", "수에즈 운하", "킬 운하", "코린토스 운하"],
+          ans: 2,
+          hint: "이집트에 있는 운하입니다.",
+          exp: "1869년 개통된 수에즈 운하 덕분에 아프리카 희망봉을 돌아가지 않아도 됩니다.",
+          reward: 100,
+        },
+        {
+          cat: "🎬 문화 · 스포츠 · 경제",
+          diff: "🟡 보통 (기본 70G)",
+          q: "주식 시장에서 주가가 장기간 하락하는 약세장을 상징하는 동물은?",
+          choices: ["황소", "곰", "독수리", "늑대"],
+          ans: 2,
+          hint: "앞발을 아래로 내려치는 모습에서 유래했습니다.",
+          exp: "상승장은 뿔을 위로 치받는 황소(Bull), 하락장은 앞발을 내리치는 곰(Bear)에 비유합니다.",
+          reward: 95,
+        },
+        {
+          cat: "🔬 과학 · 자연",
+          diff: "🟡 보통 (기본 70G)",
+          q: "물(순수한 물)이 1기압에서 밀도가 가장 높아지는 온도는 약 몇 도인가요?",
+          choices: ["0℃", "4℃", "25℃", "100℃"],
+          ans: 2,
+          hint: "덕분에 겨울철 호수가 바닥까지 얼지 않습니다.",
+          exp: "물은 4℃에서 밀도가 최대이고 얼음이 되면 부피가 커져 물 위에 뜹니다.",
+          reward: 95,
+        },
+      ];
+
+      let qIdx = 0;
+      let qHintShown = false;
+      let qSolved = false;
+
+      function renderDemoQuiz() {
+        const item = demoQuizzes[qIdx];
+        const choiceLines = item.choices.map((c, i) => `<strong>${i + 1}.</strong> ${c}`).join("<br/>");
+        const hintHtml = qHintShown
+          ? `<div style="margin-top:8px;">💡 <strong>힌트:</strong> ${item.hint} <em>(보상 -20%)</em></div>`
+          : "";
+        quizEmbedEl.className = "dc-embed c-blurple";
+        quizEmbedEl.innerHTML = `
+          <div class="dc-embed-title">❓ 상식 퀴즈 — ${item.cat}</div>
+          <div class="dc-embed-desc">
+            ${item.diff} + 스피드/연승 보너스 · ⏱️ 제한 <strong>25초</strong><br/><br/>
+            <strong>Q. ${item.q}</strong><br/><br/>
+            ${choiceLines}
+            ${hintHtml}
+            <span class="dc-subtext">아래 번호 버튼을 눌러 정답을 선택하세요! (1인 1회 기회)</span>
+          </div>
+        `;
+
+        quizChoicesEl.innerHTML = item.choices
+          .map(
+            (_, i) =>
+              `<button type="button" class="dc-btn primary" data-qchoice="${i + 1}"${qSolved ? " disabled" : ""}>${i + 1}번</button>`
+          )
+          .join("");
+
+        quizChoicesEl.querySelectorAll("[data-qchoice]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            if (qSolved) return;
+            const picked = Number(btn.getAttribute("data-qchoice"));
+            if (picked === item.ans) {
+              qSolved = true;
+              const gold = qHintShown ? Math.round(item.reward * 0.8) : item.reward;
+              quizHintBtn.disabled = true;
+              quizChoicesEl.querySelectorAll("button").forEach((b) => (b.disabled = true));
+              quizOut.hidden = false;
+              quizOut.innerHTML = `
+                <div><strong>🎉 정답! — ${picked}번 · ${item.choices[item.ans - 1]}</strong></div>
+                <div style="margin-top:4px;">💰 획득 보상: <strong>+${gold}G</strong>${qHintShown ? " (힌트 -20% 적용)" : " (기본 + 스피드 보너스)"}<br/>📖 <strong>한 줄 해설:</strong> ${item.exp}</div>
+                <div class="dc-ephemeral-foot">미리보기 데모 · 실제 봇에서는 775문항 · 5문제 골든벨도 즐길 수 있어요</div>
+              `;
+            } else {
+              btn.disabled = true;
+              quizOut.hidden = false;
+              quizOut.innerHTML = `
+                <div>❌ <strong>${picked}번</strong>은 오답입니다! 다시 골라보거나 힌트를 확인해 보세요.</div>
+                <div class="dc-ephemeral-foot">나에게만 보임 · 미리보기 데모</div>
+              `;
+            }
+          });
+        });
+
+        quizHintBtn.disabled = qHintShown || qSolved;
+        quizHintBtn.textContent = qHintShown ? "힌트 공개됨" : "💡 힌트 보기 (-20%)";
+      }
+
+      quizHintBtn.addEventListener("click", () => {
+        if (qHintShown || qSolved) return;
+        qHintShown = true;
+        renderDemoQuiz();
+      });
+
+      quizNextBtn.addEventListener("click", () => {
+        qIdx = (qIdx + 1) % demoQuizzes.length;
+        qHintShown = false;
+        qSolved = false;
+        if (quizOut) quizOut.hidden = true;
+        renderDemoQuiz();
+      });
+
+      renderDemoQuiz();
+    }
+
+    // 7) 커스텀프로필 상세 보기 버튼 3종 (본인 전용 ephemeral 미리보기)
+    const profOut = document.getElementById("demoProfileOut");
+    const profTemplates = {
+      pet: `
+        <div><strong>🍁 [단풍엔터테이먼트 대주주] 이상님의 단풍이 · 결투 전적</strong></div>
+        <div style="margin-top:6px;">
+          <strong>🍁 단풍이</strong><br/>
+          • <code>단풍이</code> · <strong>Lv.28</strong> (EXP <code>1,420</code>) · 강화: <strong>+11강</strong><br/>
+          • 기분: <code>86/100</code> · 탐험 완료: <code>19회</code>
+        </div>
+        <div style="margin-top:6px;">
+          <strong>⚔️ 공식 결투 · 대결</strong><br/>
+          • 일반 결투: <code>1,150점</code> · 12승 5패 (승률 <code>70.6%</code>) · 최고 <code>5연승</code><br/>
+          • 단풍이 대결: <code>1,080점</code> · 8승 4패 (승률 <code>66.7%</code>) · 최고 <code>3연승</code>
+        </div>
+        <div class="dc-ephemeral-foot">나에게만 보임 · 더 자세한 기록: /단풍이 정보 · /단풍이 탐험 · /결투순위</div>
+      `,
+      fish: `
+        <div><strong>🎣 [단풍엔터테이먼트 대주주] 이상님의 낚시 · 도감 기록</strong></div>
+        <div style="margin-top:6px;">
+          <strong>🎣 낚시 정보</strong><br/>
+          • 레벨: <strong>Lv.14</strong> (XP <code>420</code>) · 장착: <code>카본 낚시대</code><br/>
+          • 최대어 기록: <code>184.5cm</code> · 쓰레기 수거: <code>12회</code>
+        </div>
+        <div style="margin-top:6px;">
+          <strong>📖 물고기 도감</strong><br/>
+          • 일반 어종: <code>94/416종</code> · 희귀 어종: <code>2/9종</code> · 국가 완전정복: <code>1/9국</code>
+        </div>
+        <div class="dc-ephemeral-foot">나에게만 보임 · 더 자세한 기록: /낚시도감 · /낚시순위</div>
+      `,
+      mini: `
+        <div><strong>🎮 [단풍엔터테이먼트 대주주] 이상님의 미니게임 전적</strong></div>
+        <div style="margin-top:6px;">
+          <strong>🍳 요리 · 도감</strong><br/>
+          • 도감: <code>34/120종</code> · 총 요리: <code>48회</code> · S등급: <code>4회</code> · 태움: <code>3회</code>
+        </div>
+        <div style="margin-top:6px;">
+          <strong>❓ 상식 퀴즈 · 골든벨</strong><br/>
+          • 정답 <code>42회</code> / 오답 <code>9회</code> (정답률 <code>82.4%</code>) · 최고 <code>7연승</code> · 골든벨 우승: <code>3회</code>
+        </div>
+        <div style="margin-top:6px;">
+          <strong>🧩 단어퍼즐 · 🚩 국가맞추기</strong><br/>
+          • 단어퍼즐: 정답 <code>28</code> / 오답 <code>6</code> (<code>82.4%</code>) · 국가맞추기: 정답 <code>19</code> / 오답 <code>5</code> (<code>79.2%</code>)
+        </div>
+        <div class="dc-ephemeral-foot">나에게만 보임 · 더 자세한 기록: /요리도감 · /퀴즈 순위 · /단어퍼즐순위 · /도박전적</div>
+      `,
+    };
+
+    document.querySelectorAll("[data-prof-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (!profOut) return;
+        const key = btn.getAttribute("data-prof-tab");
+        profOut.hidden = false;
+        profOut.innerHTML = profTemplates[key] || "";
+      });
+    });
+
     // 실시간 느낌 타임스탬프 (시:분:초)
     function tickClock() {
       const now = new Date();

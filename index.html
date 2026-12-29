@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>단풍봇 — 관리 · 게임 · 경제 디스코드 봇</title>
+  <title>단풍봇 — 친목 · 게임 · 경제 · 서버 관리 디스코드 봇</title>
   <meta name="description" content="서버 관리, 60초 실시간 주식(단풍거래소), 낚시 도감, 단풍이 육성과 결투, 미니게임까지 한 번에 지원하는 디스코드 봇 단풍봇입니다." />
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -61,11 +61,11 @@
             <h1>단풍봇</h1>
             <span class="app-badge">APP</span>
           </div>
-          <p class="intro-lead">관리는 효율적이게, 채팅방은 단풍봇답게 재미있게</p>
+          <p class="intro-lead">관리는 효율적으로, 채팅방은 단풍봇답게 재미있게.</p>
           <p class="intro-desc">
-            메시지 청소·경고·로그 같은 서버 관리 기능부터 60초마다 움직이는 실시간 주식(단풍거래소),
-            9개국 물고기 도감, 단풍이 육성과 결투, 일상 미니게임까지 한 봇에 담아 두었습니다.
-            현재 새 봇 계정으로 재배포를 준비하고 있습니다.
+            친목 서버 소통을 살리는 출석·랭킹·미니게임부터 주식(단풍거래소), 낚시, 단풍이 육성, 서버 관리까지
+            지원하는 디스코드 봇입니다. 현재 <strong>베타 버전</strong>을 배포 중이며, 안정화 후 별도 재초대 없이
+            그대로 정식 버전으로 전환됩니다.
           </p>
 
           <div class="intro-actions">
@@ -74,10 +74,16 @@
             <a class="btn btn-secondary" href="#commands">명령어 보기</a>
           </div>
 
+          <div class="intro-starter" aria-label="시작 명령어">
+            <span class="intro-starter-label">시작 명령어</span>
+            <code>/도움말</code> <code>/출석</code> <code>/출석부</code> <code>/퀘스트</code>
+            <code>/밸런스게임</code> <code>/주식 시세</code> <code>/낚시</code> <code>/단풍이 키우기</code>
+          </div>
+
           <div class="intro-meta">
             <span>team DanPung · 2023.04.20</span>
             <span>운영: 이상 (_i_sang)</span>
-            <span>전역 슬래시 명령어 63개</span>
+            <span>베타 버전 배포 중</span>
           </div>
         </div>
 
@@ -87,26 +93,48 @@
       </div>
     </section>
 
-    <!-- 주 기능들 (기존 웹 구조 계승 · 플랫 리스트 행) -->
+    <!-- 주 기능들 (한디리 소갯말 5개 축 동기화) -->
     <section id="features" class="section">
       <div class="container">
         <div class="section-header">
-          <h2>주 기능들</h2>
-          <p class="section-note">서버 관리 · 경제 · 게임 · 프로필과 유틸리티</p>
+          <h2>주요 기능</h2>
+          <p class="section-note">친목 · 경제(단풍거래소) · 낚시 · 단풍이 육성 · 서버 관리</p>
         </div>
 
         <div class="feature-rows">
           <div class="feature-row">
-            <div class="feature-icon" aria-hidden="true">📈</div>
+            <div class="feature-icon" aria-hidden="true">☕</div>
             <div class="feature-label">
-              경제
-              <span>주식 · 도박 · 예측전</span>
+              친목 · 커뮤니티
+              <span>출석 · 퀴즈 · 요리 · 아바타</span>
             </div>
             <div class="feature-text">
               <p>
-                출석·퀘스트·낚시·미니게임으로 모은 골드를 60초마다 갱신되는 8개 업종 25개 종목 가상 주식(단풍거래소)이나
-                다음 턴 평균 예측전, 블랙잭·홀짝·슬롯머신으로 굴릴 수 있습니다. 세후 손익·본전가(BEP) 계산, 차트 평단가선,
-                대주주 배당과 상장폐지 사전·확정 알림을 지원합니다.
+                매일 <code>00:00 KST</code> <code>/출석 [한마디]</code> 연속 기록과 <code>/출석부</code>·<code>/출석순위</code>,
+                채팅·음성 순위, 매일 5종 <code>/퀘스트</code>로 서버 소통을 살립니다.
+                <code>/밸런스게임</code>(220+ 문항), 6개 분야 775문항 <code>/퀴즈 시작</code>·5문제 <code>/퀴즈 골든벨</code>,
+                120종 <code>/요리</code>·<code>/요리도감</code>, 1:1 <code>/결투</code>·<code>/가위바위보</code>와 함께
+                25개국 컨트리볼 <strong>9슬롯 아바타</strong>(악세서리 83종)·커스텀 <code>/칭호</code>로 개성을 표현할 수 있습니다.
+              </p>
+              <div class="feature-cmds">
+                <code>/출석</code> <code>/출석부</code> <code>/퀘스트</code> <code>/밸런스게임</code>
+                <code>/퀴즈 시작</code> <code>/퀴즈 골든벨</code> <code>/요리</code> <code>/커스텀프로필 조회</code>
+                <code>/커스텀프로필 아바타</code> <code>/칭호 상점</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">📈</div>
+            <div class="feature-label">
+              경제 · 단풍거래소
+              <span>주식 · 예측전 · 도박</span>
+            </div>
+            <div class="feature-text">
+              <p>
+                <code>09:00 ~ 01:00 (KST)</code> 개장하는 8업종 25종목 <strong>60초 실시간 시세</strong>와 7종 뉴스 전광판을 지원합니다.
+                세후 손익·본전가(BEP), 원클릭 <code>50%/전량 매도</code>, 차트 평단가선·10G 상폐선, 찌라시·대주주 배당·상폐/예측전 알림,
+                평균 예측전(1.85배)과 블랙잭·주사위·홀짝·슬롯머신까지 즐길 수 있습니다.
               </p>
               <div class="feature-cmds">
                 <code>/주식 시세</code> <code>/주식 매수</code> <code>/주식 매도</code> <code>/주식 포트폴리오</code>
@@ -116,19 +144,41 @@
           </div>
 
           <div class="feature-row">
-            <div class="feature-icon" aria-hidden="true">🎮</div>
+            <div class="feature-icon" aria-hidden="true">🎣</div>
             <div class="feature-label">
-              게임 · 육성
-              <span>낚시 · 단풍이 · 파티게임</span>
+              낚시 · 물고기 도감
+              <span>9개국 출조 · 핫타임 · 챔질</span>
             </div>
             <div class="feature-text">
               <p>
-                9개국 425종(일반 416·희귀 9) 물고기 도감과 30분 어장 핫타임, 기분이 변하는 단풍이 키우기·탐험·+15강화·1:1 결투를
-                제공합니다. 220개 이상 문항의 밸런스게임, 단어퍼즐, 국가맞추기, 반응속도, 타자연습, 해적룰렛도 바로 즐길 수 있습니다.
+                9개국 출조(<code>/낚시환경</code>)로 일반 416종·희귀 9종을 수집(<code>/물고기도감</code>)하고,
+                국가 올클리어·정복 시 골드·미끼·<strong>코디 뽑기권</strong>을 얻습니다.
+                30분마다 2개국 어장 핫타임(황금/폭우/안개), 대어 <strong>5초 챔질</strong>, 연속 콤보·쓰레기 10회 미화 보너스·깜짝 유리병,
+                낚싯대 8종·미끼 10회권과 최대어(cm) 순위를 지원합니다.
               </p>
               <div class="feature-cmds">
-                <code>/낚시</code> <code>/물고기도감</code> <code>/낚시환경</code> <code>/단풍이 키우기</code>
-                <code>/단풍이 탐험</code> <code>/단풍이 강화</code> <code>/결투</code> <code>/밸런스게임</code>
+                <code>/낚시</code> <code>/낚시환경</code> <code>/물고기도감</code> <code>/낚시상점</code>
+                <code>/낚싯대장착</code> <code>/낚시순위</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">🍁</div>
+            <div class="feature-label">
+              단풍이 육성
+              <span>이름·성격 · 탐험 · +15강</span>
+            </div>
+            <div class="feature-text">
+              <p>
+                고유 이름·성격·기분을 지닌 나만의 단풍이를 1분마다 <code>/단풍이 키우기</code>와 낙엽·돌발 이벤트,
+                요리 먹이기로 성장시킵니다. 뒷산(30분)·붉은 단풍 숲(2시간)·안개 낀 정상(6시간) <code>/단풍이 탐험</code>과 도착 알림,
+                최대 <strong><code>+15강</code></strong> 강화(보호권·<code>+10/+15강</code> 오라 해금), 소모품 4종 상점,
+                <code>/단풍이 대결</code>·<code>순위</code>까지 지원합니다.
+              </p>
+              <div class="feature-cmds">
+                <code>/단풍이 키우기</code> <code>/단풍이 정보</code> <code>/단풍이 탐험</code> <code>/단풍이 강화</code>
+                <code>/단풍이 상점</code> <code>/단풍이 대결</code> <code>/단풍이 순위</code>
               </div>
             </div>
           </div>
@@ -136,35 +186,18 @@
           <div class="feature-row">
             <div class="feature-icon" aria-hidden="true">🛡️</div>
             <div class="feature-label">
-              서버 관리
+              서버 관리 · 유틸
               <span>로그 · 경고 · 고정메시지</span>
             </div>
             <div class="feature-text">
               <p>
-                전용 채널(카테고리별/전체)·기능 ON/OFF·스태프 역할·통합 로그·환영 임베드·주식 시세판·고정메시지를 <code>/설정</code> 하나로 관리합니다.
-                필터 메시지 청소, 슬로우모드, 경고·타임아웃·추방·차단, 공지 임베드 작성, 버튼형 추첨과 서버 경제 요약까지 지원합니다.
+                <code>/청소</code>, <code>/슬로우모드</code>, <code>/경고</code> 지급·차감·기록·순위, <code>/온오프</code>와
+                <code>/로그 채팅</code>·<code>/로그 음성</code>, <code>/고정메시지</code>, <code>/주식 채널설정</code>,
+                전용 채널·환영 임베드·추첨을 깔끔하게 관리합니다. <code>/번역</code>과 <code>/마크_서버정보</code> 같은 일상 유틸리티도 함께 제공합니다.
               </p>
               <div class="feature-cmds">
-                <code>/설정 보기</code> <code>/설정 전용채널</code> <code>/설정 환영 입장</code> <code>/설정 로그 지정</code>
-                <code>/설정 주식채널 설정</code> <code>/청소</code> <code>/경고 지급</code> <code>/추첨 생성</code>
-              </div>
-            </div>
-          </div>
-
-          <div class="feature-row">
-            <div class="feature-icon" aria-hidden="true">🪪</div>
-            <div class="feature-label">
-              프로필 · 유틸
-              <span>아바타 · 칭호 · 일상 도구</span>
-            </div>
-            <div class="feature-text">
-              <p>
-                25개국 컨트리볼·표정·액세서리·배경·프레임을 조합하는 7슬롯 아바타 드레스룸과 자격 해금 칭호를 지원합니다.
-                출석·일일 퀘스트, 채팅·음성 순위, 번역, 마인크래프트 서버 정보 조회까지 함께 쓸 수 있습니다.
-              </p>
-              <div class="feature-cmds">
-                <code>/커스텀프로필 조회</code> <code>/커스텀프로필 아바타</code> <code>/칭호 상점</code>
-                <code>/출석</code> <code>/퀘스트</code> <code>/번역</code> <code>/마크_서버정보</code>
+                <code>/설정 보기</code> <code>/청소</code> <code>/슬로우모드</code> <code>/경고 지급</code>
+                <code>/고정메시지</code> <code>/추첨 생성</code> <code>/번역</code> <code>/마크_서버정보</code>
               </div>
             </div>
           </div>
@@ -202,7 +235,10 @@
               <button type="button" class="dc-ch-btn" data-channel="blackjack" data-title="# 블랙잭" data-topic="/블랙잭 — 단풍다방 마스터와 1:1 대결 (히트·스탠드·더블다운·서렌더)">
                 <span class="dc-ch-hash">#</span> 블랙잭
               </button>
-              <button type="button" class="dc-ch-btn" data-channel="profile" data-title="# 커스텀프로필" data-topic="/커스텀프로필 조회 — 자산·단풍이·도감·컨트리볼 아바타 썸네일">
+              <button type="button" class="dc-ch-btn" data-channel="quiz" data-title="# 퀴즈" data-topic="/퀴즈 시작 · /퀴즈 골든벨 — 6개 분야 775문항 · 객관식/채팅 입력 · 한 줄 해설">
+                <span class="dc-ch-hash">#</span> 퀴즈
+              </button>
+              <button type="button" class="dc-ch-btn" data-channel="profile" data-title="# 커스텀프로필" data-topic="/커스텀프로필 조회 — 명함 요약 카드 + 9슬롯 아바타 + 본인 전용 상세 보기 버튼 3종">
                 <span class="dc-ch-hash">#</span> 커스텀프로필
               </button>
             </div>
@@ -490,7 +526,36 @@
                 </div>
               </div>
 
-              <!-- 6. /커스텀프로필 조회 (실제 코드: 우측 80x80 컨트리볼 썸네일만 있고 버튼 없음) -->
+              <!-- 6. /퀴즈 시작 인터랙티브 데모 -->
+              <div id="pane-quiz" class="dc-pane">
+                <div class="dc-slash-header">
+                  <span class="dc-slash-header-inner">
+                    <span class="dc-mini-avatar">이</span>
+                    <strong style="color:#dbdee1;">이상</strong>님이 <span class="dc-slash-cmd">/퀴즈 시작</span> 사용
+                  </span>
+                </div>
+                <div class="dc-msg">
+                  <img class="dc-avatar" src="assets/img/logo.png" alt="단풍봇" />
+                  <div class="dc-content">
+                    <div class="dc-author-row">
+                      <span class="dc-author">단풍봇</span>
+                      <span class="app-badge">APP</span>
+                      <span class="dc-timestamp">오늘 오후 12:15</span>
+                    </div>
+                    <div id="demoQuizEmbed" class="dc-embed c-blurple"></div>
+                    <div class="dc-components">
+                      <div class="dc-btn-row" id="demoQuizChoices"></div>
+                      <div class="dc-btn-row">
+                        <button type="button" id="demoQuizHintBtn" class="dc-btn secondary">💡 힌트 보기 (-20%)</button>
+                        <button type="button" id="demoQuizNextBtn" class="dc-btn success">➡️ 다음 문제 체험</button>
+                      </div>
+                    </div>
+                    <div id="demoQuizOut" class="dc-ephemeral" hidden></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 7. /커스텀프로필 조회 (v30 명함 경량화 + 본인 전용 상세 보기 버튼 3종) -->
               <div id="pane-profile" class="dc-pane">
                 <div class="dc-slash-header">
                   <span class="dc-slash-header-inner">
@@ -509,9 +574,9 @@
                     <div class="dc-embed c-teal">
                       <div class="dc-embed-grid">
                         <div class="dc-embed-main">
-                          <div class="dc-embed-title">🍁 [단풍엔터테이먼트 대주주] 이상님의 프로필 카드</div>
+                          <div class="dc-embed-title">🍁 [단풍엔터테이먼트 대주주] 이상님의 프로필</div>
                           <div class="dc-embed-desc">
-                            <strong>상태 메시지:</strong> 단풍봇 리뉴얼 준비 중<br />
+                            <strong>상태 메시지:</strong> 단풍봇 베타 운영 중<br />
                             <strong>현재 상태:</strong> 온라인 · <strong>기분:</strong> 평온<br />
                             <strong>성별:</strong> 선택 안함 · <strong>생일:</strong> 설정 안함 · <strong>취미:</strong> 코딩
                           </div>
@@ -528,15 +593,25 @@
                           </div>
                         </div>
                         <div>
-                          <div class="dc-field-name">🍁 단풍이 · 공식 결투</div>
+                          <div class="dc-field-name">📋 활동 · 🏷️ 꾸미기</div>
                           <div class="dc-field-val">
-                            • 단풍이: <code>단풍이</code> · Lv.<strong>28</strong> (<strong>+11강</strong>)<br />
-                            • 결투 전적: 12승 5패 · 점수 <code>1,150점</code>
+                            • 출석: 이 서버 <code>14일</code> (🔥6일) / 전체 <code>14일</code> (🔥6일)<br />
+                            • 퀘스트 올클: <code>9회</code> (🔥4일) · 도박: <code>22판</code> (<code>+3,400G</code>)<br />
+                            • 칭호: <code>단풍엔터테이먼트 대주주</code> · 명패: <code>🍁 단풍 명패</code><br />
+                            • 🏆 해금 수집: 칭호 <code>8/29종</code> · 특수 코디 <code>6/28종</code>
                           </div>
                         </div>
                       </div>
-                      <div class="dc-embed-footer">/커스텀프로필 설정 · /커스텀프로필 아바타 · /칭호 설정으로 꾸밀 수 있습니다.</div>
+                      <div class="dc-embed-footer">버튼으로 상세 보기(본인만 표시) · 전체 기록: /단풍이 정보 · /낚시도감 · /요리도감 · /퀴즈 순위 · /도박전적</div>
                     </div>
+                    <div class="dc-components">
+                      <div class="dc-btn-row">
+                        <button type="button" class="dc-btn secondary" data-prof-tab="pet">🍁 단풍이 · 결투</button>
+                        <button type="button" class="dc-btn secondary" data-prof-tab="fish">🎣 낚시 · 도감</button>
+                        <button type="button" class="dc-btn secondary" data-prof-tab="mini">🎮 미니게임 전적</button>
+                      </div>
+                    </div>
+                    <div id="demoProfileOut" class="dc-ephemeral" hidden></div>
                   </div>
                 </div>
               </div>
@@ -562,6 +637,21 @@
               <a data-link="support" href="https://discord.gg/kFcyNQNSje" style="font-size:0.8rem; font-weight:600;">서포트 서버 →</a>
             </div>
             <div class="board-panel-body">
+              <div class="notice-item">
+                <div class="notice-meta">
+                  <span class="notice-badge">배포</span>
+                  <span>2026.12.29</span>
+                  <span>작성: 이상 (_i_sang)</span>
+                </div>
+                <h3 class="notice-title">단풍봇 베타 버전 배포 안내</h3>
+                <p class="notice-body">
+                  핵심 기능 구현을 마쳐 <strong>단풍봇 베타 버전</strong>을 먼저 배포합니다.
+                  상단 <strong>디스코드에 초대하기</strong> 버튼으로 바로 추가해 사용해 보실 수 있으며,
+                  안정화 이후 <strong>별도 재초대 없이 이 봇을 그대로 정식 버전으로 전환</strong>할 예정입니다.
+                  베타 기간 중 밸런스 조정이나 오류 수정 과정에서 일부 기록이 변경될 수 있으며,
+                  오류 제보나 개선 아이디어는 서포트 서버에 편하게 남겨 주세요.
+                </p>
+              </div>
               <div class="notice-item">
                 <div class="notice-meta">
                   <span class="notice-badge">공지</span>
@@ -597,8 +687,20 @@
             <div class="board-panel-body">
               <ul class="patch-list">
                 <li>
-                  <span class="patch-ver">v0.0.0</span>
-                  봇 부활중
+                  <span class="patch-ver">Beta</span>
+                  단풍봇 베타 버전 배포 시작 (추후 별도 재초대 없이 정식 전환)
+                </li>
+                <li>
+                  <span class="patch-ver">프로필</span>
+                  <code>/커스텀프로필 조회</code> 명함 경량화 및 본인 전용 상세 보기 버튼 3종 추가
+                </li>
+                <li>
+                  <span class="patch-ver">미니게임</span>
+                  상식 퀴즈 775문항·5문제 골든벨 개편 및 불조절 <code>/요리</code>·120종 <code>/요리도감</code> 추가
+                </li>
+                <li>
+                  <span class="patch-ver">꾸미기</span>
+                  9슬롯 컨트리볼 아바타 드레스룸(악세서리 83종) · 자격 해금 알림 시스템 도입
                 </li>
               </ul>
             </div>
@@ -616,7 +718,7 @@
         </div>
 
         <div class="cmd-toolbar">
-          <input type="search" id="cmdSearch" class="cmd-search" placeholder="명령어 또는 기능 검색 (예: 주식, 알림, 낚시, 경고, 로그)" aria-label="명령어 검색" />
+          <input type="search" id="cmdSearch" class="cmd-search" placeholder="명령어 또는 기능 검색 (예: 출석, 퀴즈, 요리, 주식, 낚시, 단풍이, 경고)" aria-label="명령어 검색" />
           <span id="cmdCount" style="font-size:0.83rem; color:var(--text-muted); font-weight:600;"></span>
         </div>
 
