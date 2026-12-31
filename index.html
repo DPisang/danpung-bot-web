@@ -3,12 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>단풍봇 — 친목 · 게임 · 경제 · 서버 관리 디스코드 봇</title>
-  <meta name="description" content="서버 관리, 60초 실시간 주식(단풍거래소), 낚시 도감, 단풍이 육성과 결투, 미니게임까지 한 번에 지원하는 디스코드 봇 단풍봇입니다." />
+  <title>단풍봇 — 컨트리볼 감성 실시간 주식 · 낚시 · 생활 게임봇</title>
+  <meta name="description" content="60초 실시간 단풍거래소, 9개국 425종 낚시 도감, 단풍이 육성, 9슬롯 컨트리볼 아바타, 3단계 초기 설정 마법사까지 한 번에 지원하는 디스코드 봇 단풍봇입니다." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="단풍봇 — 컨트리볼 감성 실시간 주식 · 낚시 · 생활 게임봇" />
+  <meta property="og:description" content="60초 실시간 단풍거래소, 9개국 425종 낚시 도감, 9슬롯 컨트리볼 아바타, 3단계 초기 설정 마법사까지! 모든 서버에서 자산·코디가 그대로 유지됩니다." />
+  <meta property="og:image" content="assets/img/guide/guide_1.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="단풍봇 — 디스코드 실시간 주식·생활 게임봇" />
+  <meta name="twitter:description" content="손그림 컨트리볼 아바타와 60초 단풍거래소를 지금 내 서버에 초대해 보세요." />
+  <meta name="twitter:image" content="assets/img/guide/guide_1.png" />
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/hub_extra.css" />
 </head>
 <body>
   <header class="navbar">
@@ -20,12 +29,14 @@
       </a>
 
       <nav class="nav-links" aria-label="메뉴">
-        <a href="index.html#features" class="active">주 기능</a>
+        <a href="index.html#guide" class="active">길라잡이</a>
+        <a href="index.html#features">주 기능</a>
         <a href="index.html#preview">미리보기</a>
+        <a href="index.html#setup">초기 설정</a>
         <a href="index.html#updates">공지·패치</a>
         <a href="index.html#commands">명령어</a>
-        <a href="terms.html" class="">이용약관</a>
-        <a href="privacy.html" class="">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
       </nav>
 
       <div class="nav-actions">
@@ -38,8 +49,10 @@
 
     <div id="mobileDrawer" class="mobile-drawer">
       <div class="mobile-drawer-links">
+        <a href="index.html#guide">그림 길라잡이</a>
         <a href="index.html#features">주 기능</a>
         <a href="index.html#preview">실제 동작 미리보기</a>
+        <a href="index.html#setup">3단계 초기 설정</a>
         <a href="index.html#updates">최근 공지 · 최근 패치</a>
         <a href="index.html#commands">명령어 목록</a>
         <a href="terms.html">이용약관</a>
@@ -61,34 +74,64 @@
             <h1>단풍봇</h1>
             <span class="app-badge">APP</span>
           </div>
-          <p class="intro-lead">관리는 효율적으로, 채팅방은 단풍봇답게 재미있게.</p>
+          <p class="intro-lead">관리는 간편하게, 채팅방은 컨트리볼 감성으로 재미있게.</p>
           <p class="intro-desc">
-            친목 서버 소통을 살리는 출석·랭킹·미니게임부터 주식(단풍거래소), 낚시, 단풍이 육성, 서버 관리까지
+            60초마다 움직이는 실시간 <strong>단풍거래소(주식)</strong>부터 9개국 낚시 도감, 단풍이 육성,
+            손그림 <strong>컨트리볼 9슬롯 아바타</strong>, 클릭만으로 끝나는 <strong>3단계 서버 초기 설정</strong>까지
             지원하는 디스코드 봇입니다. 현재 <strong>베타 버전</strong>을 배포 중이며, 안정화 후 별도 재초대 없이
             그대로 정식 버전으로 전환됩니다.
           </p>
 
           <div class="intro-actions">
             <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">디스코드에 초대하기</a>
-            <a class="btn btn-blurple" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
-            <a class="btn btn-secondary" href="#commands">명령어 보기</a>
+            <a class="btn btn-blurple" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 · 체험 서버</a>
+            <a class="btn btn-secondary" href="#guide">그림 길라잡이</a>
           </div>
 
           <div class="intro-starter" aria-label="시작 명령어">
             <span class="intro-starter-label">시작 명령어</span>
-            <code>/도움말</code> <code>/출석</code> <code>/출석부</code> <code>/퀘스트</code>
-            <code>/밸런스게임</code> <code>/주식 시세</code> <code>/낚시</code> <code>/단풍이 키우기</code>
+            <code>/도움말</code> <code>/출석</code> <code>/퀘스트</code> <code>/주식 시세</code>
+            <code>/낚시</code> <code>/단풍이 키우기</code> <code>/커스텀프로필 아바타</code> <code>/설정 보기</code>
           </div>
 
           <div class="intro-meta">
-            <span>team DanPung · 2023.04.20</span>
-            <span>운영: 이상 (_i_sang)</span>
+            <span>어느 서버에 초대해도 지갑 · 도감 · 코디 그대로 유지</span>
+            <span>team DanPung · 운영: 이상 (_i_sang)</span>
             <span>베타 버전 배포 중</span>
           </div>
         </div>
 
         <div class="intro-mascot">
           <img src="assets/img/hero.png" alt="단풍이 일러스트" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 그림 길라잡이 4장 (v35 컨트리볼 에셋) -->
+    <section id="guide" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>한눈에 보는 단풍봇 길라잡이</h2>
+          <p class="section-note">봇 안에서 <code>/도움말</code>을 입력하면 볼 수 있는 4장 그림 안내입니다. 이미지를 누르면 원본 크기로 볼 수 있어요.</p>
+        </div>
+
+        <div class="visual-grid-2">
+          <a class="visual-card" href="assets/img/guide/guide_1.png" target="_blank" rel="noopener">
+            <img src="assets/img/guide/guide_1.png" alt="단풍봇 길라잡이 1/4 — 단풍봇 한눈에 보기" loading="lazy" />
+            <span>1/4 · 단풍봇 한눈에 보기</span>
+          </a>
+          <a class="visual-card" href="assets/img/guide/guide_2.png" target="_blank" rel="noopener">
+            <img src="assets/img/guide/guide_2.png" alt="단풍봇 길라잡이 2/4 — 첫날 시드머니 모으기" loading="lazy" />
+            <span>2/4 · 첫날 시드머니 모으기</span>
+          </a>
+          <a class="visual-card" href="assets/img/guide/guide_3.png" target="_blank" rel="noopener">
+            <img src="assets/img/guide/guide_3.png" alt="단풍봇 길라잡이 3/4 — 단풍거래소 &amp; 리스크 관리" loading="lazy" />
+            <span>3/4 · 단풍거래소 &amp; 리스크 관리</span>
+          </a>
+          <a class="visual-card" href="assets/img/guide/guide_4.png" target="_blank" rel="noopener">
+            <img src="assets/img/guide/guide_4.png" alt="단풍봇 길라잡이 4/4 — 꾸미기 · 해금 · 순위" loading="lazy" />
+            <span>4/4 · 꾸미기 · 해금 · 순위</span>
+          </a>
         </div>
       </div>
     </section>
@@ -132,8 +175,8 @@
             </div>
             <div class="feature-text">
               <p>
-                <code>09:00 ~ 01:00 (KST)</code> 개장하는 8업종 25종목 <strong>60초 실시간 시세</strong>와 7종 뉴스 전광판을 지원합니다.
-                세후 손익·본전가(BEP), 원클릭 <code>50%/전량 매도</code>, 차트 평단가선·10G 상폐선, 찌라시·대주주 배당·상폐/예측전 알림,
+                <code>09:00 ~ 01:00 (KST)</code> 개장하는 8업종 25종목 <strong>60초 실시간 시세</strong>와 실시간 뉴스 전광판을 지원합니다.
+                세후 손익·수수료 포함 본전가, 원클릭 <code>50%/전량 매도</code>, 차트 평단가선·10G 상폐선, 찌라시·대주주 배당·상폐/예측전 알림,
                 평균 예측전(1.85배)과 블랙잭·주사위·홀짝·슬롯머신까지 즐길 수 있습니다.
               </p>
               <div class="feature-cmds">
@@ -191,8 +234,8 @@
             </div>
             <div class="feature-text">
               <p>
-                <code>/설정</code> 하나로 로그·고정메시지·주식 시세판·전용채널·환영 임베드·권한점검·경고 자동조치를 통합 관리하고,
-                <code>/경고</code>, <code>/유저점검</code>, <code>/임베드작성</code>·<code>/임베드수정</code>, <code>/청소</code>, <code>/추첨</code>을 지원합니다.
+                초대 직후 뜨는 <strong>3단계 초기 설정 마법사</strong>와 <code>/설정 보기</code> 빠른 설정 패널로 스태프 역할·로그·주식 시세판·전용채널·고정메시지·환영 인사를 클릭만으로 관리합니다.
+                우클릭 앱 메뉴(<code>유저 점검</code>·<code>경고 지급</code>·<code>임베드 수정</code>), <code>/유저점검</code> 즉시 조치·스태프 메모, <code>/청소</code>, <code>/추첨</code>도 지원합니다.
                 <code>/번역</code>과 <code>/마크_서버정보</code> 같은 일상 유틸리티도 함께 제공합니다.
               </p>
               <div class="feature-cmds">
@@ -343,10 +386,10 @@
                       <div class="dc-embed-title">이상님의 주식 포트폴리오</div>
                       <div class="dc-embed-desc">
                         👉 🔺 👑 <strong>단풍엔터테이먼트</strong> <code>엔터·게임</code> 200주 📰
-                        <span class="dc-subtext">평단 165.00G ➔ 현재 218.50G · 본전(BEP) <strong>172.77G</strong></span>
+                        <span class="dc-subtext">평단 165.00G ➔ 현재 218.50G · 본전가 <strong>172.77G</strong></span>
                         <span class="dc-subtext">평가 43,700.00G | <strong>세후 예상 41,733.50G (+8,733.50G / +26.5%)</strong></span><br />
                         🔻 <strong>지원의학</strong> <code>바이오</code> 50주 ⚠️관리(2/3)
-                        <span class="dc-subtext">평단 18.00G ➔ 현재 9.40G · 본전(BEP) <strong>19.05G</strong></span>
+                        <span class="dc-subtext">평단 18.00G ➔ 현재 9.40G · 본전가 <strong>19.05G</strong></span>
                         <span class="dc-subtext">평가 470.00G | <strong>세후 예상 444.15G (-455.85G / -50.7%)</strong></span><br />
                         ------------------------<br />
                         💰 총 평가금액: <strong>44,170.00G</strong> (매수원금 33,900.00G · 세전 +10,270.00G / +30.3%)<br />
@@ -499,7 +542,7 @@
                       <div class="dc-embed-title">🃏 블랙잭 (판돈 1,000G)</div>
                       <div class="dc-embed-desc">
                         마스터: &ldquo;자, 패 돌려볼까. 이번 판은 어떨지 보자고.&rdquo;
-                        <span class="dc-subtext">1덱 · 딜러 S17 · 블랙잭 3:2 · 시간 초과 시 자동 스탠드</span>
+                        <span class="dc-subtext">1덱 · 딜러 17 이상 멈춤 · 블랙잭 3:2 · 시간 초과 시 자동 스탠드</span>
                       </div>
                       <div class="dc-fields">
                         <div>
@@ -622,8 +665,44 @@
       </div>
     </section>
 
+    <!-- 서버 관리자용 3단계 초기 설정 마법사 안내 (v36) -->
+    <section id="setup" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>초대 후 1분, 3단계 초기 설정 마법사</h2>
+          <p class="section-note">서버에 초대하면 뜨는 <strong>⚙️ 초기 설정 마법사</strong> 버튼으로 역할·로그·시세판·전용채널을 클릭만으로 끝낼 수 있습니다.</p>
+        </div>
+
+        <div class="visual-grid-3">
+          <a class="visual-card" href="assets/img/setup/setup_1.png" target="_blank" rel="noopener">
+            <img src="assets/img/setup/setup_1.png" alt="1/3 단계 — 봇 역할 위치 및 스태프 역할 설정" loading="lazy" />
+            <span>1/3 · 역할 위치 &amp; 스태프 역할</span>
+          </a>
+          <a class="visual-card" href="assets/img/setup/setup_2.png" target="_blank" rel="noopener">
+            <img src="assets/img/setup/setup_2.png" alt="2/3 단계 — 로그 채널 연동 (3종 통합 가능)" loading="lazy" />
+            <span>2/3 · 로그 채널 연동 (3종 통합)</span>
+          </a>
+          <a class="visual-card" href="assets/img/setup/setup_3.png" target="_blank" rel="noopener">
+            <img src="assets/img/setup/setup_3.png" alt="3/3 단계 — 주식 시세판 &amp; 게임 전용채널 설정" loading="lazy" />
+            <span>3/3 · 시세판 &amp; 전용채널</span>
+          </a>
+        </div>
+
+        <div class="setup-cta-bar">
+          <div>
+            <strong>전 서버 자산 · 도감 · 코디 그대로 유지</strong>
+            <p>서포트 서버에서 먼저 체험한 뒤, 친구 서버에 초대해도 내 기록이 그대로 이어집니다.</p>
+          </div>
+          <div class="setup-cta-actions">
+            <a class="btn btn-outline" data-link="support" href="https://discord.gg/kFcyNQNSje">체험 서버 먼저 가기</a>
+            <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">내 서버에 초대하기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 최근 공지 & 최근 패치 (기존 웹 구조 반영) -->
-    <section id="updates" class="section">
+    <section id="updates" class="section alt">
       <div class="container">
         <div class="section-header">
           <h2>최근 공지 &amp; 패치</h2>
@@ -687,6 +766,14 @@
             <div class="board-panel-body">
               <ul class="patch-list">
                 <li>
+                  <span class="patch-ver">v36</span>
+                  초대 환영 버튼 · <strong>3단계 초기 설정 마법사</strong> · 우클릭 앱 메뉴 3종(유저 점검·경고 지급·임베드 수정) · <code>/유저점검</code> 즉시 조치 및 스태프 메모 · <code>/설정 보기</code> 빠른 설정 패널 · 자동완성 <code>/언밴</code>·<code>/추첨</code>
+                </li>
+                <li>
+                  <span class="patch-ver">v35</span>
+                  컨트리볼 손그림 <strong>그림 길라잡이 4장</strong> 및 바로가기 버튼 · <code>/커스텀프로필 설정</code> 선택 입력 · <code>/홀짝</code> 선택지 드롭다운 · 잔액 부족 및 휴장 안내 링크 개선
+                </li>
+                <li>
                   <span class="patch-ver">Beta</span>
                   단풍봇 베타 버전 배포 시작 (추후 별도 재초대 없이 정식 전환)
                 </li>
@@ -710,7 +797,7 @@
     </section>
 
     <!-- 명령어들 (컴팩트 리스트형) -->
-    <section id="commands" class="section alt">
+    <section id="commands" class="section">
       <div class="container">
         <div class="section-header">
           <h2>명령어들</h2>

@@ -1,0 +1,84 @@
+/* 단풍봇 초대 허브 확장 스타일 (길라잡이 4장 · 3단계 초기 설정 · CTA 바)
+ * 기존 assets/css/style.css를 건드리지 않고 보조 스타일만 추가합니다.
+ */
+
+.visual-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.visual-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.visual-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 14px;
+  background: rgba(255, 248, 236, 0.04);
+  border: 1px solid rgba(224, 134, 62, 0.28);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.visual-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(224, 134, 62, 0.72);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+}
+
+.visual-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 9px;
+  display: block;
+}
+
+.visual-card span {
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: center;
+  opacity: 0.92;
+}
+
+.setup-cta-bar {
+  margin-top: 20px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border: 1px solid rgba(184, 107, 104, 0.42);
+  background: rgba(184, 107, 104, 0.09);
+}
+
+.setup-cta-bar strong {
+  font-size: 1rem;
+}
+
+.setup-cta-bar p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  opacity: 0.84;
+}
+
+.setup-cta-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 820px) {
+  .visual-grid-2,
+  .visual-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
