@@ -1,6 +1,6 @@
 /* =========================================================
    단풍봇 공식 홈페이지 설정 & 인터랙션
-   추후 새 봇 초대 링크나 Koreanbots 주소가 생기면
+   봇 초대 링크나 Koreanbots 주소를 변경할 때는
    아래 SITE_CONFIG의 빈 문자열("")만 채워 넣으시면 됩니다.
    ========================================================= */
 
@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   botName: "단풍봇",
   operatorName: "이상 (_i_sang)",
   supportServerUrl: "https://discord.gg/kFcyNQNSje",
-  botInviteUrl: "https://discord.com/oauth2/authorize?client_id=1585676651394760877",
+  botInviteUrl: "https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands",
   koreanbotsUrl: "",
 };
 
@@ -198,7 +198,7 @@ window.SITE_CONFIG = {
         } else if (action === "chart") {
           pfOut.innerHTML = `<div><strong>📈 ${selected} 시세 차트</strong></div><div style="margin-top:4px;">최근 30틱 차트 이미지에 <strong>내 평단가 점선</strong>과 저가 구간 <strong>10G 상폐 기준선</strong>, 최고·최저가, 관련 뉴스를 함께 띄워줍니다.</div><div class="dc-ephemeral-foot">나에게만 보임 · 미리보기 데모</div>`;
         } else {
-          pfOut.innerHTML = `<div>🔄 현재 시세 기준으로 포트폴리오의 세후 예상 손익과 본전가(BEP)를 다시 계산했습니다.</div><div class="dc-ephemeral-foot">나에게만 보임 · 미리보기 데모</div>`;
+          pfOut.innerHTML = `<div>🔄 현재 시세 기준으로 포트폴리오의 세후 예상 손익과 본전가를 다시 계산했습니다.</div><div class="dc-ephemeral-foot">나에게만 보임 · 미리보기 데모</div>`;
         }
       });
     });

@@ -41,7 +41,7 @@
 
       <div class="nav-actions">
         <a class="btn btn-outline" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
-        <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">봇 초대</a>
+        <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">봇 초대</a>
       </div>
 
       <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
@@ -60,7 +60,7 @@
       </div>
       <div style="display:flex; gap:8px;">
         <a class="btn btn-outline" style="flex:1;" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
-        <a class="btn btn-maple" style="flex:1;" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">봇 초대</a>
+        <a class="btn btn-maple" style="flex:1;" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">봇 초대</a>
       </div>
     </div>
   </header>
@@ -83,7 +83,7 @@
           </p>
 
           <div class="intro-actions">
-            <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">디스코드에 초대하기</a>
+            <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">디스코드에 초대하기</a>
             <a class="btn btn-blurple" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 · 체험 서버</a>
             <a class="btn btn-secondary" href="#guide">그림 길라잡이</a>
           </div>
@@ -156,8 +156,8 @@
                 매일 <code>00:00 KST</code> <code>/출석 [한마디]</code> 연속 기록과 <code>/출석부</code>·<code>/출석순위</code>,
                 채팅·음성 순위, 매일 5종 <code>/퀘스트</code>로 서버 소통을 살립니다.
                 <code>/밸런스게임</code>(220+ 문항), 6개 분야 775문항 <code>/퀴즈 시작</code>·5문제 <code>/퀴즈 골든벨</code>,
-                120종 <code>/요리</code>·<code>/요리도감</code>, 1:1 <code>/결투</code>·<code>/가위바위보</code>와 함께
-                25개국 컨트리볼 <strong>9슬롯 아바타</strong>(악세서리 83종)·커스텀 <code>/칭호</code>로 개성을 표현할 수 있습니다.
+                120종 <code>/요리</code>·<code>/요리도감</code>, 손그림 카드 <code>/타자연습</code>·랜덤 함정 <code>/반응속도</code> 채널 대결(최대 3R), 1:1 <code>/결투</code>·<code>/가위바위보</code>와 함께
+                25개국 컨트리볼 <strong>9슬롯 아바타</strong>(옷장·고화질 저장)·커스텀 <code>/칭호</code>·명패로 개성을 표현할 수 있습니다.
               </p>
               <div class="feature-cmds">
                 <code>/출석</code> <code>/출석부</code> <code>/퀘스트</code> <code>/밸런스게임</code>
@@ -695,7 +695,7 @@
           </div>
           <div class="setup-cta-actions">
             <a class="btn btn-outline" data-link="support" href="https://discord.gg/kFcyNQNSje">체험 서버 먼저 가기</a>
-            <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877">내 서버에 초대하기</a>
+            <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">내 서버에 초대하기</a>
           </div>
         </div>
       </div>
@@ -765,6 +765,22 @@
             </div>
             <div class="board-panel-body">
               <ul class="patch-list">
+                <li>
+                  <span class="patch-ver">v40</span>
+                  <code>/반응속도</code> 랜덤 함정(0~2회)·대기 회색 분리·채널 대결(최대 3R) · 명패 색 적용 범위 확장(출석·퀘스트·드레스룸/옷장·상점·알림·육성) · 환영/퇴장 <code>{join_order}</code>·초대자 역추적(<code>{inviter}</code>) · 권장 권한 초대 링크 적용
+                </li>
+                <li>
+                  <span class="patch-ver">v39</span>
+                  손그림 노트 카드 <code>/타자연습</code>(복붙 방지)·채널 다인 대결(최대 3R) · 한국어 자모 분당 타수(타/분) 및 오타 구간 안내 · 저작권 안전 4개 언어 문장 정비
+                </li>
+                <li>
+                  <span class="patch-ver">v38</span>
+                  아바타 코디 <strong>옷장</strong>(기본 2칸 무료·최대 5칸 확장) · <code>1280×1280</code> 고화질 워터마크 PNG 저장 · <code>/임베드작성</code> 구분선 카드(V2) · <code>/반응속도</code>·<code>/타자연습</code> 순위 연결
+                </li>
+                <li>
+                  <span class="patch-ver">v37</span>
+                  베타 한정 <code>[BETA]</code> 4단계 보상(소급 지급) · <code>/설정</code> 권한점검·안내 보강
+                </li>
                 <li>
                   <span class="patch-ver">v36</span>
                   초대 환영 버튼 · <strong>3단계 초기 설정 마법사</strong> · 우클릭 앱 메뉴 3종(유저 점검·경고 지급·임베드 수정) · <code>/유저점검</code> 즉시 조치 및 스태프 메모 · <code>/설정 보기</code> 빠른 설정 패널 · 자동완성 <code>/언밴</code>·<code>/추첨</code>
