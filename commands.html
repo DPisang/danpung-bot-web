@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>단풍봇 명령어 모음 — 주식 · 낚시 · 출석 · 단풍이 · 길드 · 미니게임 · 서버 관리</title>
+  <meta name="description" content="디스코드 봇 단풍봇의 전체 슬래시 명령어 목록과 사용법입니다. 60초 실시간 주식, 9개국 낚시, 출석체크, 단풍이 무한의 탑·환생, 길드 주간 보스, 컨트리볼 아바타, 서버 관리 명령어를 검색해 보세요." />
+  <meta name="keywords" content="단풍봇 명령어, 디스코드 주식 봇 명령어, 디스코드 낚시 봇 명령어, 디스코드 출석 봇, 디스코드 길드 보스, 단풍이 키우기, 디스코드 관리 봇 명령어" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#da4a38" />
+  <link rel="canonical" href="https://dpisang.github.io/danpung-bot-web/commands.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="단풍봇 (Danpung Bot)" />
+  <meta property="og:url" content="https://dpisang.github.io/danpung-bot-web/commands.html" />
+  <meta property="og:title" content="단풍봇 명령어 모음 — 주식 · 낚시 · 출석 · 단풍이 · 길드 · 미니게임 · 서버 관리" />
+  <meta property="og:description" content="디스코드 봇 단풍봇의 전체 슬래시 명령어 목록과 사용법입니다. 60초 실시간 주식, 9개국 낚시, 출석체크, 단풍이 무한의 탑·환생, 길드 주간 보스, 컨트리볼 아바타, 서버 관리 명령어를 검색해 보세요." />
+  <meta property="og:image" content="https://dpisang.github.io/danpung-bot-web/assets/img/og_banner.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="단풍봇 명령어 모음 — 주식 · 낚시 · 출석 · 단풍이 · 길드 · 미니게임 · 서버 관리" />
+  <meta name="twitter:description" content="디스코드 봇 단풍봇의 전체 슬래시 명령어 목록과 사용법입니다. 60초 실시간 주식, 9개국 낚시, 출석체크, 단풍이 무한의 탑·환생, 길드 주간 보스, 컨트리볼 아바타, 서버 관리 명령어를 검색해 보세요." />
+  <meta name="twitter:image" content="https://dpisang.github.io/danpung-bot-web/assets/img/og_banner.png" />
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/hub_extra.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "단풍봇 홈",
+          "item": "https://dpisang.github.io/danpung-bot-web/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "명령어 모음",
+          "item": "https://dpisang.github.io/danpung-bot-web/commands.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar" src="assets/img/logo.png" alt="단풍봇" width="256" height="235" decoding="async" />
+        <span>단풍봇</span>
+        <span class="app-badge">APP</span>
+      </a>
+
+      <nav class="nav-links" aria-label="메뉴">
+        <a href="index.html">홈</a>
+        <a href="commands.html" class="active">명령어</a>
+        <a href="guide.html">서버 설정 가이드</a>
+        <a href="changelog.html">패치노트</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-outline" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">봇 초대</a>
+      </div>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="index.html">홈 · 주요 기능</a>
+        <a href="commands.html">전체 명령어 모음</a>
+        <a href="guide.html">서버 설정 가이드 · 환영 치환자</a>
+        <a href="changelog.html">업데이트 · 패치노트</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <a class="btn btn-outline" style="flex:1;" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" style="flex:1;" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">봇 초대</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="index.html">홈</a> <span>/</span> <span>명령어 모음</span>
+        </nav>
+        <h1>단풍봇 전체 명령어 모음</h1>
+        <p>디스코드 채팅창에서 <code>/</code>를 입력해 바로 사용할 수 있는 단풍봇의 모든 카테고리별 슬래시 명령어, 사용법, 비용 및 쿨타임 안내입니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cmd-toolbar">
+          <input type="search" id="cmdSearch" class="cmd-search" placeholder="명령어 또는 기능 검색 (예: 출석, 주식, 낚시, 단풍이, 길드, 요리, 타자연습, 설정)" aria-label="명령어 검색" />
+          <span id="cmdCount" style="font-size:0.83rem; color:var(--text-muted); font-weight:600;">47개 표시</span>
+        </div>
+
+        <div id="cmdTabs" class="cmd-tabs" role="tablist" aria-label="명령어 카테고리">
+<button type="button" class="cmd-tab active" data-cat="all">전체 (47)</button>
+<button type="button" class="cmd-tab" data-cat="stock">단풍거래소 (주식) (11)</button>
+<button type="button" class="cmd-tab" data-cat="fishing">낚시 · 물고기 도감 (5)</button>
+<button type="button" class="cmd-tab" data-cat="pet_duel">단풍이 · 결투 (6)</button>
+<button type="button" class="cmd-tab" data-cat="guild">길드 · 보스 레이드 (3)</button>
+<button type="button" class="cmd-tab" data-cat="gambling">도박 · 경제 (5)</button>
+<button type="button" class="cmd-tab" data-cat="profile_daily">프로필 · 칭호 · 출석 · 퀘스트 (6)</button>
+<button type="button" class="cmd-tab" data-cat="games">미니게임 (5)</button>
+<button type="button" class="cmd-tab" data-cat="util_misc">유틸 · 마크 · 정보 (2)</button>
+<button type="button" class="cmd-tab" data-cat="server_admin">서버 관리 (관리자·스태프) (4)</button>
+        </div>
+        <div id="cmdList" class="cmd-list">
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 시세</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">25개 종목 현재가·등락률·속보·장 상태 확인</div>
+                <p class="cmd-row-detail">8개 업종별 종목 현재가, 전 턴 대비 등락률, 진행 중인 뉴스 속보, 개장/휴장 상태를 보여줍니다. 휴장 중 조회하면 일일 퀘스트 주식 미션이 진행됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 시세 [업종]</code> · 무료 · 쿨타임 없음 (시세는 60초마다 갱신)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 시세">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 매수</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">주식 매수 &amp; 상폐 알림 설정 (수량 0/생략 시 최대 매수)</div>
+                <p class="cmd-row-detail">선택한 종목을 현재가로 매수합니다. 수량을 생략하거나 <code>0</code>을 입력하면 수수료를 포함해 살 수 있는 최대 수량으로 자동 매수합니다. <code>상폐알림</code> 인자로 알림 방식도 함께 설정할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 매수 (종목) [수량] [상폐알림]</code> · 매수 수수료 1.5% · 개장 시간(09:00~01:00 KST)에만 가능</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 매수">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 매도</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">보유 주식 매도 (수량 0/생략 시 전량 매도)</div>
+                <p class="cmd-row-detail">보유한 주식을 현재가로 매도해 실현 손익을 확정합니다. 해당 종목의 대주주라면 매도 거래세가 <code>-1%p</code> 할인됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 매도 (종목) [수량]</code> · 매도 거래세 5.5% (대주주 4.5%) · 개장 시간에만 가능</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 매도">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 포트폴리오</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">보유 종목·세후 예상 손익·본전가·원클릭 매도·최근 상폐 내역</div>
+                <p class="cmd-row-detail">보유 종목의 평단가, 현재 평가액, 매도세를 반영한 <strong>세후 예상 손익·수수료 포함 본전가</strong>, 최근 상장폐지 청산 내역을 보여줍니다. 하단 메뉴와 버튼으로 바로 <code>50%/전량 매도</code>, <code>차트 보기</code>, <code>시세판</code>으로 이동할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 포트폴리오</code> · 무료 · 상시 조회 가능</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 포트폴리오">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 차트</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">최근 30턴 차트 · 내 평단가선 · 10G 상폐선 · 최고/최저가</div>
+                <p class="cmd-row-detail">해당 종목의 최근 30턴 가격 흐름을 차트로 그려주며, 보유 종목이면 <strong>내 평단가선</strong>, 저가 구간이면 <strong>10G 상폐 기준선</strong>과 최고·최저가, 관련 뉴스를 함께 안내합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 차트 (종목)</code> · 무료 · 휴장 중에도 조회 가능</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 차트">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 알림</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">상폐 사전·확정 알림 및 예측전 결과 DM 설정 (유저 공통 · 기본 꺼짐)</div>
+                <p class="cmd-row-detail">보유 종목의 관리종목(1/3·2/3턴) 사전 경고와 상장폐지 확정 알림, 그리고 다음 턴 평균 예측전 결과 DM 수신 여부를 설정합니다. 인자 없이 실행하면 버튼으로 편하게 토글할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 알림 [방식] [상폐범위] [예측결과]</code> · 무료 · 나만 보기</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 알림">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 찌라시</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">단풍다방 마스터에게 다음 턴 주가 찌라시 듣기 (60% 진실)</div>
+                <p class="cmd-row-detail">단풍다방 마스터에게 정보비를 내고 다음 턴 방향성 찌라시를 나만 보기로 듣습니다. <code>⏳ 예고</code> 종목이 있으면 높은 확률로 발표 결과를 미리 귀띔해 줍니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 찌라시</code> · 정보비 1,500G (정보 대방출 타임 시 500G · 진실 70%) · 개장 시간에만 가능</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 찌라시">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 대주주</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">종목별 대주주·01:00 예상 배당·탈환 수량 확인</div>
+                <p class="cmd-row-detail">평가액 <code>10,000G</code> 이상 보유 1위 유저가 대주주가 되며, 장 마감(01:00 KST) 시 0.5% 배당(종목당 최대 1,500G / 일 최대 5,000G)을 받습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 대주주 [종목]</code> · 무료 · 상시 조회 가능</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 대주주">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 랭킹</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">누적 실현 손익 기준 수익왕·흑우 순위</div>
+                <p class="cmd-row-detail">매도·상장폐지로 확정된 누적 실현 손익 기준 수익왕과 흑우(손실왕) TOP 순위를 <code>이 서버</code> 또는 <code>전체</code> 범위로 조회합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 랭킹 [유형] [범위]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 랭킹">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주식 양도</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">보유 주식을 다른 유저에게 양도</div>
+                <p class="cmd-row-detail">보유 중인 주식을 다른 유저에게 넘겨줍니다. 현재 시세 기준 양도 수수료가 발송자에게 부과됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/주식 양도 (유저) (종목) (수량)</code> · 수수료 3% (최소 50G)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주식 양도">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/설정 주식채널 설정 · 해제</div>
+                <span class="cmd-row-cat">📈 단풍거래소 (주식)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">[관리자] 서버 실시간 시세판·개장/마감 공지 연동</div>
+                <p class="cmd-row-detail">지정한 채널에 60초마다 갱신되는 실시간 시세판과 <strong>전용 뉴스 전광판</strong>, 개장·마감 브리핑을 띄웁니다. <code>/설정 주식채널 해제</code>로 중단할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/설정 주식채널 설정 (시세채널) [갱신방식] [공지채널]</code> · 서버 관리자 권한 필요</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/설정 주식채널 설정">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/낚시</div>
+                <span class="cmd-row-cat">🎣 낚시 · 물고기 도감</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">현재 설정된 국가에서 물고기·보물·희귀 어종 낚시</div>
+                <p class="cmd-row-detail">장착한 낚싯대와 보유 미끼(자동 소모)를 사용해 물고기를 낚습니다. 신규 어종 등록 시 보너스 골드, 국가 도감 완성 시 추가 보상과 코디 뽑기권을 받습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/낚시</code> · 무료 · 쿨타임 3초</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/낚시">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/물고기도감</div>
+                <span class="cmd-row-cat">🎣 낚시 · 물고기 도감</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">일반 416종·희귀 9종 수집률 및 국가 완성 보상 확인</div>
+                <p class="cmd-row-detail">전체 또는 특정 국가의 도감 수집률과 실측 최대어(cm)·완성 보상 현황을 확인하며, 하단 드롭다운으로 9개국 상세 도감을 바로 전환할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/물고기도감 [국가] [유저]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/물고기도감">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/낚시환경</div>
+                <span class="cmd-row-cat">🎣 낚시 · 물고기 도감</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">9개국 실시간 어장 핫타임 현황판 조회 및 출조지 변경</div>
+                <p class="cmd-row-detail">국가를 비우고 입력하면 30분마다 바뀌는 9개국 실시간 어장 핫타임(황금/폭우/안개) 현황판이 열리며, 하단 드롭다운에서 바로 출조지를 이동할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/낚시환경 [국가]</code> · 무료 · 횟수 제한 없음</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/낚시환경">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/낚시상점 · /낚싯대장착</div>
+                <span class="cmd-row-cat">🎣 낚시 · 물고기 도감</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">8종 낚싯대 및 10회권 미끼 구매와 장착</div>
+                <p class="cmd-row-detail">상위 낚싯대일수록 실패·쓰레기가 줄고 대어·보물·희귀 확률과 보상 배율이 올라갑니다. 구매 즉시 자동 장착되며, 다른 낚싯대로 바꿀 때 <code>/낚싯대장착</code>을 사용하세요.</p>
+                <div class="cmd-row-meta">사용법: <code>/낚시상점  /  /낚싯대장착</code> · 낚싯대 10G~150,000G · 미끼 300G / 1,500G</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/낚시상점">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/낚시순위</div>
+                <span class="cmd-row-cat">🎣 낚시 · 물고기 도감</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">낚시 레벨 · 통합/일반/희귀 최대어(cm) 순위 (이 서버 / 전체)</div>
+                <p class="cmd-row-detail">낚시 레벨과 실측 크기(cm) 기준 <strong>통합 최대어 · 일반 최대어 · 희귀 최대어</strong> 순위를 <code>이 서버</code> 또는 <code>전체</code> 범위로 확인합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/낚시순위 [기준] [범위] [page]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/낚시순위">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/단풍이 키우기</div>
+                <span class="cmd-row-cat">🍁 단풍이 · 결투</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">1분마다 기분·경험치 성장 · 대성공 · 낙엽 줍줍 · 돌발 이벤트</div>
+                <p class="cmd-row-detail">단풍이를 키우며 기분을 올리고, 대성공(2배 EXP)·낙엽 줍줍·2지선다 돌발 미니 이벤트를 만납니다. 영양제·고급 비료도 자동 적용됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/단풍이 키우기</code> · 무료 · 쿨타임 1분 (영양제로 무시 가능)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/단풍이 키우기">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/단풍이 탐험</div>
+                <span class="cmd-row-cat">🍁 단풍이 · 결투</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">일반 지역 탐험(일 5회) · 무한의 탑(방치 등반) · 영구 유물 4종 · 환생</div>
+                <p class="cmd-row-detail">일반 탐험(뒷산·숲·정상, 안전 수령 vs 더 깊숙이 1.7배)과 무한의 탑(전투력 가속 등반 · 5/10층 보스 최초 돌파 보상 · 층별 일일 골드 한도)을 골라 보냅니다. <code>Lv.25</code> 또는 <code>30층</code> 달성 시 환생(<code>+강</code>·이름·성격 유지)으로 환생석을 얻어 영구 유물 4종을 강화할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/단풍이 탐험 [탭]</code> · 일반 탐험 0~300G(일 5회) · 탑 무료(패배 시 1분 정비 · 층당 100G/일 3,000G 기본 상한)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/단풍이 탐험">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/단풍이 강화</div>
+                <span class="cmd-row-cat">🍁 단풍이 · 결투</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">단풍이 장비 강화 (+1강 ~ +15강)</div>
+                <p class="cmd-row-detail">골드를 소모해 단풍이의 HP·공격력·방어력을 강화합니다. +5강 이상 실패 시 단계 하락 위험이 있으며, 강화 보호권이 있으면 자동 방어됩니다. +10/+15강 달성 시 특수 오라 테두리가 해금됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/단풍이 강화</code> · 500G ~ 250,000G (단계별 상이)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/단풍이 강화">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/단풍이 상점</div>
+                <span class="cmd-row-cat">🍁 단풍이 · 결투</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">성장·탐험·무한의 탑·길드 보스 소모품 9종 구매</div>
+                <p class="cmd-row-detail">영양제·고급 비료·전투 물약·강화 보호권·질풍의 나뭇잎·단풍 꿀떡·행운의 거름·투지의 부적(길드 보스 +15%)·성격 변경권을 구매합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/단풍이 상점</code> · 300G ~ 50,000G</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/단풍이 상점">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/단풍이 정보 · 순위</div>
+                <span class="cmd-row-cat">🍁 단풍이 · 결투</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">단풍이 이름·성격·기분·환생·탑 최고층 확인 및 순위 조회</div>
+                <p class="cmd-row-detail">단풍이의 고유 이름 설정(최초 무료 · 변경 150,000G), 단풍 꿀떡·성격 변경권 사용, 환생 횟수·탑 최고층·전투력·탐험 상태와 환생·레벨 / 무한의 탑 최고층 순위를 확인합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/단풍이 정보  /  /단풍이 순위 [범위] [기준] [page]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/단풍이 정보">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/단풍이 대결 · /결투 · /결투순위</div>
+                <span class="cmd-row-cat">🍁 단풍이 · 결투</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">유저 1:1 친선전(무료) 및 판돈 공식전</div>
+                <p class="cmd-row-detail">판돈 <code>0G</code>는 수락 없이 즉시 친선전, <code>1G ~ 1,000,000G</code>는 상대 수락 후 공식전으로 진행됩니다. 공식전 전적·연승·점수는 <code>/결투순위 [유형] [기준] [범위]</code>에서 확인합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/단풍이 대결 (상대) [판돈]  /  /결투 (상대) [판돈]</code> · 쿨타임 30초(결투)/60초(단풍이) · 100G↑ 판돈 5% 수수료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/단풍이 대결">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/길드 생성 · 정보 · 검색 · 가입 · 기부</div>
+                <span class="cmd-row-cat">🏰 길드 · 보스 레이드</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">길드 창설·기부 성장(Lv.1~10 · 정원 10→30명) · 자유/초대 가입 · 길드원 정렬</div>
+                <p class="cmd-row-detail">어느 서버에서든 같은 길드로 활동하며, 길드원들이 매일 골드를 기부(1인 일일 최대 10,000G)해 최대 Lv.10(정원 30명 · 주간 보상 +50% · 보스 피해 +16%)까지 성장시킵니다. <code>/길드 정보</code>에서 길드원 5종 정렬과 최근 활동 로그를 볼 수 있고, <code>/길드 알림</code>에서 정산·공지·레벨업 DM 알림을 켜고 끌 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/길드 생성 (이름) [태그] [가입방식] [소개]  /  /길드 검색 (검색어)  /  /길드 기부 [금액]</code> · 창설 10,000G · 탈퇴/추방 쿨타임 24시간 · 기부 일일 10,000G</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/길드 생성">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/길드 초대 · 초대코드 · 소개 · 공지 · 관리</div>
+                <span class="cmd-row-cat">🏰 길드 · 보스 레이드</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">크로스 서버 초대코드 · 소개/공지 분리 · 부길드장 · 유료 이름/태그 변경 · 신고</div>
+                <p class="cmd-row-detail">같은 서버는 <code>/길드 초대</code>, 다른 서버 친구는 <code>/길드 초대코드</code>로 초대합니다. 외부 공개 <code>소개</code>(60자)와 길드원 전용 <code>공지</code>(150자 · 선택 DM 발송)를 따로 관리하며 외부 링크는 차단됩니다. 길드장은 부길드장(최대 2명) 임명, 가입방식 전환, 이름(10만G)·태그(5만G) 변경(7일 쿨타임)을 할 수 있고, 30일 이상 미활동 시 자동 승계가 열립니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/길드 초대 (상대)  /  /길드 초대코드 (작업)  /  /길드 소개 · 공지 · 부길드장 · 이름변경 · 태그변경</code> · 이름변경 100,000G · 태그변경 50,000G (7일 쿨타임)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/길드 초대">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/길드 보스 · /길드 랭킹</div>
+                <span class="cmd-row-cat">🏰 길드 · 보스 레이드</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">5종 로테이션 주간 길드 보스 레이드 &amp; 랭킹 6종·명예의 전당</div>
+                <p class="cmd-row-detail">매주 월요일 00:00 KST에 보스 5종(낙엽 골렘·안개 여우·서리 멧돼지·심해 이무기·홍염의 거목)이 순환하며, Lv.1부터 무한 단계로 등장합니다. 하루 2회 공격 가능하며(<code>전투 물약</code>·<code>투지의 부적</code>·탑 유물·길드 레벨 보너스 반영), 최소 1회 참여 시 주간 정산에서 유물 조각·소모품·골드를 수령합니다. 랭킹은 종합·정예(상위 10명)·인당 평균·길드 레벨/기부·우리 길드 기여도·명예의 전당 6종을 지원합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/길드 보스  /  /길드 랭킹 [기준]</code> · 무료 · 일 2회 공격 (00:00 KST 초기화) · 매주 월요일 00:00 KST 정산</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/길드 보스">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/잔액 · /돈순위</div>
+                <span class="cmd-row-cat">🎲 도박 · 경제</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">보유 골드 확인 및 부자 TOP 10 조회</div>
+                <p class="cmd-row-detail">현재 현금 잔액과 서버/전체 골드 TOP 10 순위를 확인합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/잔액  /  /돈순위 [범위]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/잔액">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/블랙잭</div>
+                <span class="cmd-row-cat">🎲 도박 · 경제</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">단풍다방 마스터와 1:1 블랙잭 (히트·스탠드·더블다운·서렌더)</div>
+                <p class="cmd-row-detail">합이 21에 가까운 쪽이 승리합니다. 첫 2장 21(블랙잭)은 3:2(+150%) 배당이며, 마스터는 17 이상이면 더 뽑지 않고 멈춥니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/블랙잭 (판돈)</code> · 판돈 100G ~ 50,000G (더블다운 시 최대 100,000G)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/블랙잭">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/가위바위보</div>
+                <span class="cmd-row-cat">🎲 도박 · 경제</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">솔로 5연승 심리전 또는 1:1 3판 2선승 대결</div>
+                <p class="cmd-row-detail">상대를 비우면 마스터의 힌트를 읽으며 5연승에 도전하고, 상대를 멘션하면 유저 간 3판 2선승 판돈 대결을 합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/가위바위보 (판돈) [상대]</code> · 솔로 최대 100,000G / 1:1 최대 1,000,000G</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/가위바위보">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/주사위 · /홀짝 · /슬롯머신</div>
+                <span class="cmd-row-cat">🎲 도박 · 경제</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">빠른 단판 미니 도박 3종</div>
+                <p class="cmd-row-detail">• 주사위: 적중 +150% / 실패 -50%
+• 홀짝: 성공 +25% / 실패 -25% (최소 100G)
+• 슬롯머신: 2개 일치 10배 / 3개 잭팟 50배 / 꽝 -80%</p>
+                <div class="cmd-row-meta">사용법: <code>/주사위 (금액) (1~6) · /홀짝 (금액) (홀/짝) · /슬롯머신 (금액)</code> · 최대 판돈 100,000G</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/주사위">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/도박전적</div>
+                <span class="cmd-row-cat">🎲 도박 · 경제</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">누적 도박 판수·승률·순손익·상세 기록 조회</div>
+                <p class="cmd-row-detail">본인 또는 다른 유저의 전체 도박 전적과 블랙잭·슬롯·가위바위보 등 세부 통계를 확인합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/도박전적 [유저]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/도박전적">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/커스텀프로필 조회</div>
+                <span class="cmd-row-cat">🪪 프로필 · 칭호 · 출석 · 퀘스트</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">자산·단풍이·도감·전적·컨트리볼 종합 프로필 카드</div>
+                <p class="cmd-row-detail">단풍봇의 모든 활동 기록과 컨트리볼 아바타를 한 장에 모아 보여줍니다. 설정을 안 한 유저도 기본 카드로 조회됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/커스텀프로필 조회 [유저]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/커스텀프로필 조회">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/커스텀프로필 설정</div>
+                <span class="cmd-row-cat">🪪 프로필 · 칭호 · 출석 · 퀘스트</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">프로필 소개 문구 및 전용 테두리 색(임베드색) 설정</div>
+                <p class="cmd-row-detail">커스텀 프로필 카드에 표시될 소개와 6자리 헥스코드 테두리 색(<code>#FF5733</code> 또는 <code>FF5733</code>)을 원하는 항목만 골라 수정합니다(비운 항목은 기존 값 유지). 커스텀 색은 명패 색보다 우선 적용됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/커스텀프로필 설정 [닉네임] [상태메시지] [현재상태] [현재기분] [임베드색] ...</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/커스텀프로필 설정">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/커스텀프로필 아바타</div>
+                <span class="cmd-row-cat">🪪 프로필 · 칭호 · 출석 · 퀘스트</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">9슬롯 실시간 아바타 드레스룸 · 코디 옷장 · 1280×1280 고화질 저장</div>
+                <p class="cmd-row-detail">국가·표정·눈/안경·모자·목/가슴·좌/우 소품·배경·테두리 9슬롯을 조합하며 실시간 미리보기를 확인합니다. <code>[옷장]</code>에 자주 입는 코디를 저장(기본 2칸 무료 · 최대 5칸 확장)해 바로 갈아입고, <code>[고화질 저장]</code>으로 1280×1280 워터마크 PNG를 내려받을 수 있어요.</p>
+                <div class="cmd-row-meta">사용법: <code>/커스텀프로필 아바타</code> · 국가·표정·기본 악세서리 6종 무료 / 상점·자격 해금 파츠 정가 구매</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/커스텀프로필 아바타">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/커스텀프로필 뽑기</div>
+                <span class="cmd-row-cat">🪪 프로필 · 칭호 · 출석 · 퀘스트</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">배경·테두리 뽑기 · 악세서리 뽑기 및 코디 조각 확정 교환</div>
+                <p class="cmd-row-detail">배경·테두리 뽑기와 악세서리 뽑기를 분리 운영합니다(일반 60% · 희귀 32% · 전설 8%). 중복 파츠는 코디 조각으로 환급되며, <code>[조각 교환]</code>에서 원하는 미보유 배경·테두리를 확정 교환할 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/커스텀프로필 뽑기 [종류]</code> · 1회 6,000G (뽑기권 우선 소모) · 5회 28,000G</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/커스텀프로필 뽑기">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/칭호 상점 · /칭호 설정</div>
+                <span class="cmd-row-cat">🪪 프로필 · 칭호 · 출석 · 퀘스트</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">칭호·명패·커스텀 칭호 구매 및 장착·해금 알림 설정</div>
+                <p class="cmd-row-detail">상점에서 일반/자격 해금 칭호·명패 15종(일반 11종 + 무료 해금 4종)·커스텀 칭호권을 이용하고, <code>/칭호 설정</code>에서 장착과 해금 알림 방식을 바꿉니다. 장착 명패 색은 프로필·출석·퀘스트·드레스룸/옷장·도감·포트폴리오/알림·상점·단풍이 육성 화면에 자동 반영됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/칭호 상점  /  /칭호 설정</code> · 칭호 5,000G~500,000G · 명패 15,000G~1,000,000G (자격 해금 4종 무료)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/칭호 상점">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/출석 · /출석부 · /출석순위 · /퀘스트</div>
+                <span class="cmd-row-cat">🪪 프로필 · 칭호 · 출석 · 퀘스트</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">매일 00:00 KST 출석 체크 및 5종 일일 퀘스트</div>
+                <p class="cmd-row-detail">각 서버마다 하루 1회 /출석으로 출석부·서버 기록을 남길 수 있으며, 골드 보상·일일 퀘스트·칭호용 전역 출석일은 하루 첫 출석 1회에만 지급됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/출석 [한마디]  /  /퀘스트</code> · 무료 · 매일 00:00 KST 초기화</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/출석">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/밸런스게임</div>
+                <span class="cmd-row-cat">🎮 미니게임</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">일상 밸런스게임 A/B 실시간 투표</div>
+                <p class="cmd-row-detail">랜덤 밸런스게임 문항을 출제해 채널 멤버들과 실시간 A/B 투표를 진행합니다. 일일 퀘스트와 칭호 조건에도 반영됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/밸런스게임</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/밸런스게임">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/단어퍼즐 · /단어퍼즐순위</div>
+                <span class="cmd-row-cat">🎮 미니게임</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">7초 글자 섞인 단어 맞히기 (속도·콤보 보너스)</div>
+                <p class="cmd-row-detail">글자 순서가 섞인 단어를 7초 안에 채팅으로 맞히면 기본 보상 + 속도/콤보 보너스 골드를 획득합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/단어퍼즐  /  /단어퍼즐순위 [범위] [page]</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/단어퍼즐">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/퀴즈 시작 · /퀴즈 골든벨 · /퀴즈 순위</div>
+                <span class="cmd-row-cat">🎮 미니게임</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">6개 분야 상식 퀴즈 · 5문제 연속 골든벨 (한 줄 해설)</div>
+                <p class="cmd-row-detail">객관식 버튼이나 입력창·채팅으로 정답을 맞히며, 난이도·스피드·연승 보너스와 한 줄 해설을 제공합니다. <code>/퀴즈 골든벨</code>은 5문제 연속 배틀로 우승 보너스를 지급합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/퀴즈 시작 [카테고리] [난이도]  /  /퀴즈 골든벨 [카테고리]  /  /퀴즈 순위 [범위]</code> · 무료 (기본 40~110G + 스피드/연승 보너스 · 힌트 -20%)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/퀴즈 시작">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/요리 · /요리도감</div>
+                <span class="cmd-row-cat">🎮 미니게임</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">최대 3턴 불조절·양념 미니게임 · 120종 요리 도감 · 판매/단풍이 먹이기</div>
+                <p class="cmd-row-detail">강불·약불·비밀 양념을 조합해 화력 100%(숯덩이)를 피하며 최고 등급(F~S)을 노립니다. 완성된 요리는 손님에게 판매하거나 단풍이에게 먹여(일일 최대 10회) 경험치·기분을 올릴 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/요리  /  /요리도감 [유저]</code> · 무료 (쿨타임 15초 · 먹이기 1일 10회)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/요리">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/국가맞추기 · /반응속도 · /타자연습 · /해적룰렛</div>
+                <span class="cmd-row-cat">🎮 미니게임</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">국기 맞히기·반응속도(함정/채널 대결)·타자(개인/채널 대결)·파티 미니게임 모음</div>
+                <p class="cmd-row-detail">국기 보고 나라 맞히기(+10G), 페이크 신호(0~3회) 반응속도 측정 &amp; 채널 대결(최대 3R · 전체·서버 TOP 10 순위 · 일일 소액 보상), 4개 언어(한·영·일·중) 손그림 카드 타자연습 &amp; 채널 대결(최대 3R · 한국어 타/분 + 언어별·서버별 순위 · 일일 소액 보상), 해적룰렛, <code>/임포</code>, <code>/판사님</code>, <code>/거짓말탐지기</code>를 즐길 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/국가맞추기 · /반응속도 [모드] [라운드] · /타자연습 (언어) [모드] [라운드] · /해적룰렛</code> · 무료 (타자연습·반응속도 통과 시 각각 일일 최대 3회 소액 골드)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/국가맞추기">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/도움말 · /명령어 · /개발정보</div>
+                <span class="cmd-row-cat">🛠️ 유틸 · 마크 · 정보</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">봇 길라잡이·기능 가이드·명령어 상세 도움말 및 개발팀 정보</div>
+                <p class="cmd-row-detail"><code>/도움말</code>에서 봇 길라잡이·기능별 규칙·명령어 상세 예시를 보고, <code>/명령어</code>에서 카테고리별 명령어 목록(서버 관리자 모음 포함)을 빠르게 훑어볼 수 있습니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/도움말 [구분] [검색어]  /  /명령어 [카테고리]  /  /개발정보</code> · 무료 (나만 보기 출력)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/도움말">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/번역 · /선택 · /랜덤숫자 · /마크_*</div>
+                <span class="cmd-row-cat">🛠️ 유틸 · 마크 · 정보</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">일상 유틸리티 및 마인크래프트 서버/그라데이션 도구</div>
+                <p class="cmd-row-detail">다국어 번역, 랜덤 선택, 마인크래프트 자바 서버 상태 조회 및 헥스 그라데이션 미리보기를 제공합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/번역 (언어) (문장) · /선택 (항목들) · /마크_서버정보 · /마크_그라데이션</code> · 무료</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/번역">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/설정 보기 · 권한점검 · 전용채널 · 기능토글 · 스태프역할 · 경고자동조치</div>
+                <span class="cmd-row-cat">⚙️ 서버 관리 (관리자·스태프)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">[관리자] 통합 현황 · 봇 권한 자가진단 · 전용 채널 · 기능 ON/OFF · 경고 자동조치</div>
+                <p class="cmd-row-detail"><code>/설정 보기</code>의 <strong>[빠른 설정 변경]</strong>과 <strong>[3단계 초기 설정 마법사]</strong>로 스태프 역할·로그·주식채널·전용채널·기능토글을 클릭만으로 설정할 수 있어요. <code>/설정 경고자동조치</code>를 인자 없이 실행하면 대화형 패널에서 규칙·프리셋·만료기간을 편하게 관리합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/설정 보기  /  /설정 권한점검  /  /설정 전용채널 (작업) [카테고리] [channel]  /  /설정 경고자동조치 (작업)</code> · 서버 관리자 권한 필요 (<code>/설정 보기</code>는 스태프 허용)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/설정 보기">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/설정 환영 · 로그 · 주식채널 · 고정메시지</div>
+                <span class="cmd-row-cat">⚙️ 서버 관리 (관리자·스태프)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">[관리자] 환영·퇴장 카드 입력창 · 통합 로그 · 주식 시세판 · 고정메시지</div>
+                <p class="cmd-row-detail">입력창(팝업)으로 환영·퇴장 카드와 자동 변환 단어(<code>{user}</code>, <code>{join_order}</code>, <code>{inviter}</code>, <code>{invite_code}</code>, <code>{stay_days}</code> 등 22종)를 설정하고, 채팅·음성·제재·입퇴장 로그(초대자 추적 포함)와 실시간 주식 시세판·고정메시지를 <code>/설정</code> 아래에서 통합 관리합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/설정 환영 입장|퇴장|자동역할|테스트|치환자 · /설정 로그 지정|제외채널|현황|해제</code> · 서버 관리자 권한 필요 (<code>현황</code>·<code>테스트</code> 스태프 허용)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/설정 환영">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/경고 · /유저점검 · /타임아웃 · /추방 · /차단 · /언밴 · /청소 · /슬로우모드</div>
+                <span class="cmd-row-cat">⚙️ 서버 관리 (관리자·스태프)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">[스태프/관리자] 경고(자동조치)·모더레이션 유저점검·타임아웃·추방·차단/언밴·필터 청소</div>
+                <p class="cmd-row-detail"><code>/유저점검</code>(스태프 메모·경고·타임아웃·추방·차단 즉시 처리), 우클릭 앱 메뉴(<code>유저 점검</code>·<code>경고 지급</code>·<code>임베드 수정</code>), 자동완성 <code>/언밴</code>, DM 사유 안내, 필터 메시지 청소를 제공합니다. 제재 로그 지정 시 Discord 직접 차단/해제도 함께 기록됩니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/경고 지급|차감|기록|순위|초기화 · /유저점검 (user) · /언밴 (유저id) · /청소 (개수) [필터]</code> · 서버 관리자 또는 지정 스태프 역할 필요</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/경고">복사</button>
+            </div>
+            <div class="cmd-row">
+              <div>
+                <div class="cmd-row-name">/임베드작성 · /임베드수정 · /추첨 · /경제통계</div>
+                <span class="cmd-row-cat">⚙️ 서버 관리 (관리자·스태프)</span>
+              </div>
+              <div>
+                <div class="cmd-row-summary">[스태프/관리자] 공지 임베드·구분선 카드 작성/수정 · 버튼형 추첨 · 서버 경제 요약</div>
+                <p class="cmd-row-detail">입력창(팝업)으로 일반 임베드 또는 제목-본문 실선 구분이 들어간 <code>구분선 카드</code>를 작성하고, <code>/임베드수정</code>이나 메시지 우클릭 <code>임베드 수정</code>으로 제자리에서 고칠 수 있습니다. 자동완성·중복 제외 재추첨을 지원하는 버튼형 추첨(<code>/추첨 목록</code>)과 이 서버의 경제·활동 통계를 제공합니다.</p>
+                <div class="cmd-row-meta">사용법: <code>/임베드작성 [채널] [스타일] · /임베드수정 (메시지링크) · /추첨 생성|목록|종료|재추첨 · /경제통계 [공개]</code> · 서버 관리자 / 스태프 권한 필요 (<code>/경제통계</code>는 관리자)</div>
+              </div>
+              <button type="button" class="cmd-copy" data-copy="/임베드작성">복사</button>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color:#f2f3f5;">단풍봇 (Danpung Bot)</strong> · team DanPung. 2023.04.20<br />
+          <span>운영: 이상 (_i_sang) · v0.9.3 (Beta)</span>
+        </div>
+        <div class="footer-links">
+          <a href="commands.html">명령어 모음</a>
+          <a href="guide.html">서버 설정 가이드</a>
+          <a href="changelog.html">패치노트</a>
+          <a data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+          <a data-link="koreanbots" href="#koreanbots-pending">Koreanbots</a>
+          <a href="terms.html">이용약관</a>
+          <a href="privacy.html">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="footer-sub">
+        <span>© team DanPung · Operated by 이상 (_i_sang)</span>
+        <span>단풍봇은 Discord Inc.와 제휴 관계가 없는 독립 디스코드 봇입니다.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/commands_data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

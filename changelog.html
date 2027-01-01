@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>단풍봇 패치노트 · 업데이트 내역 (v0.1.0 ~ v0.9.3 Beta)</title>
+  <meta name="description" content="디스코드 봇 단풍봇의 버전별 패치노트와 업데이트 기록입니다. 무한의 탑, 길드 주간 보스 레이드, 컨트리볼 아바타 해금 파츠, 서버 관리 기능 개선 내역을 확인하세요." />
+  <meta name="keywords" content="단풍봇 패치노트, 단풍봇 업데이트, 디스코드 봇 업데이트, 단풍봇 v0.9.3" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#da4a38" />
+  <link rel="canonical" href="https://dpisang.github.io/danpung-bot-web/changelog.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="단풍봇 (Danpung Bot)" />
+  <meta property="og:url" content="https://dpisang.github.io/danpung-bot-web/changelog.html" />
+  <meta property="og:title" content="단풍봇 패치노트 · 업데이트 내역 (v0.1.0 ~ v0.9.3 Beta)" />
+  <meta property="og:description" content="디스코드 봇 단풍봇의 버전별 패치노트와 업데이트 기록입니다. 무한의 탑, 길드 주간 보스 레이드, 컨트리볼 아바타 해금 파츠, 서버 관리 기능 개선 내역을 확인하세요." />
+  <meta property="og:image" content="https://dpisang.github.io/danpung-bot-web/assets/img/og_banner.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="단풍봇 패치노트 · 업데이트 내역 (v0.1.0 ~ v0.9.3 Beta)" />
+  <meta name="twitter:description" content="디스코드 봇 단풍봇의 버전별 패치노트와 업데이트 기록입니다. 무한의 탑, 길드 주간 보스 레이드, 컨트리볼 아바타 해금 파츠, 서버 관리 기능 개선 내역을 확인하세요." />
+  <meta name="twitter:image" content="https://dpisang.github.io/danpung-bot-web/assets/img/og_banner.png" />
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/hub_extra.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "단풍봇 홈",
+          "item": "https://dpisang.github.io/danpung-bot-web/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "패치노트",
+          "item": "https://dpisang.github.io/danpung-bot-web/changelog.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar" src="assets/img/logo.png" alt="단풍봇" width="256" height="235" decoding="async" />
+        <span>단풍봇</span>
+        <span class="app-badge">APP</span>
+      </a>
+
+      <nav class="nav-links" aria-label="메뉴">
+        <a href="index.html">홈</a>
+        <a href="commands.html">명령어</a>
+        <a href="guide.html">서버 설정 가이드</a>
+        <a href="changelog.html" class="active">패치노트</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-outline" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">봇 초대</a>
+      </div>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="index.html">홈 · 주요 기능</a>
+        <a href="commands.html">전체 명령어 모음</a>
+        <a href="guide.html">서버 설정 가이드 · 환영 치환자</a>
+        <a href="changelog.html">업데이트 · 패치노트</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <a class="btn btn-outline" style="flex:1;" data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+        <a class="btn btn-maple" style="flex:1;" data-link="invite" href="https://discord.com/oauth2/authorize?client_id=1585676651394760877&permissions=1376808987766&integration_type=0&scope=bot+applications.commands">봇 초대</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="index.html">홈</a> <span>/</span> <span>패치노트</span>
+        </nav>
+        <h1>단풍봇 업데이트 · 패치노트</h1>
+        <p>베타 배포(v0.1.0)부터 최신 버전(v0.9.3 Beta)까지의 주요 기능 추가 및 개선 기록입니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="changelog-list">
+        <article class="changelog-card">
+          <div class="changelog-card-head">
+            <span class="patch-ver">v0.9.3</span>
+            <h2>콘텐츠 보상 · 칭호 · 아바타 해금 · 일일 퀘스트 연동</h2>
+            <span style="margin-left:auto; font-size:0.82rem; color:var(--text-muted);">2027-01-01</span>
+          </div>
+          <ul>
+            <li>무한의 탑·환생·길드 레이드 신규 칭호 10종(등반가, 탑의 개척자, 천공의 정복자, 윤회의 시작, 불멸의 단풍, 영겁의 수호자, 길드 개척자, 길드의 기둥, 보스 슬레이어, 주간 MVP) 추가</li>
+            <li>무료 영구 해금 명패 2종([탑정복], [레이드]) 추가</li>
+            <li>컨트리볼 해금 파츠 4종(무한의 탑 100층 정상 배경, 환생의 오라 테두리, 보스 뿔 왕관, 길드 대형 군기) 추가</li>
+            <li>환생·탑 정산·길드 기부·주간 보스 정산 시 자동 해금 알림 연동</li>
+            <li>일일 퀘스트에 무한의 탑 도전 및 길드 가입자 전용 퀘스트(보스 토벌·길드 후원) 추가 및 올클리어 소모품 풀 최신화</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-card-head">
+            <span class="patch-ver">v0.9.2</span>
+            <h2>중규모 길드 성장·기부 · 크로스 서버 초대 · 개인 DM 알림</h2>
+            <span style="margin-left:auto; font-size:0.82rem; color:var(--text-muted);">2027-01-01</span>
+          </div>
+          <ul>
+            <li>길드 기부 성장 시스템(Lv.1 10명 → Lv.10 최대 30명 · 주간 보스 보상 최대 +50% · 보스 피해 최대 +16%)</li>
+            <li>자유 가입 / 초대 전용 전환, /길드 검색 및 즉시 합류 버튼, 타 서버 유저용 /길드 초대코드 도입</li>
+            <li>개인별 선택형 DM 알림(/길드 알림: 주간 정산·공지·레벨업) 및 외부 소개(60자)/내부 공지(150자) 분리·외부 링크 차단</li>
+            <li>길드 이름·태그 중복 방지, 유료 변경(7일 쿨타임), 부길드장(최대 2명), 30일 미활동 자동 승계, 해산 확인 입력창</li>
+            <li>/길드 정보 5종 길드원 정렬 및 최근 활동 로그, /길드 랭킹 레벨·기부 순위 추가 및 정예 랭킹 상위 10명 확대</li>
+            <li>환영 설정 입력창 45자 초과 오류 수정 및 운영·개인정보 도구 안정화</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-card-head">
+            <span class="patch-ver">v0.9.1</span>
+            <h2>유저 길드 &amp; 주간 길드 보스 레이드 · 무한의 탑 개선</h2>
+            <span style="margin-left:auto; font-size:0.82rem; color:var(--text-muted);">2026-12-30</span>
+          </div>
+          <ul>
+            <li>유저 생성형 길드 및 5종 보스 로테이션(낙엽 골렘·안개 여우·서리 멧돼지·심해 이무기·홍염의 거목) 주간 레이드 도입</li>
+            <li>무한의 탑 5층 구간 트랙·다음 보스/보물상자 안내, 유물 조각 소모품 교환소, /단풍이 상점 9종(투지의 부적 추가)</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-card-head">
+            <span class="patch-ver">v0.9.0</span>
+            <h2>/단풍이 탐험 4탭 개편 — 무한의 탑 · 환생 · 영구 유물</h2>
+            <span style="margin-left:auto; font-size:0.82rem; color:var(--text-muted);">2026-12-29</span>
+          </div>
+          <ul>
+            <li>일반 탐험·무한의 탑·영구 유물 4종·환생을 하나의 탐험 패널로 통합</li>
+            <li>/단풍이 상점 확장(질풍의 나뭇잎·단풍 꿀떡·행운의 거름·성격 변경권) 및 탑 최고층 순위 추가</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-card-head">
+            <span class="patch-ver">v0.8.0 ~ v0.8.2</span>
+            <h2>손그림 타자연습 · 반응속도 채널 대결 · 명패 확장</h2>
+            <span style="margin-left:auto; font-size:0.82rem; color:var(--text-muted);">2026-12-28</span>
+          </div>
+          <ul>
+            <li>손그림 노트 카드 /타자연습(4개 언어) 및 채널 다인 대결(최대 3R)</li>
+            <li>/반응속도 페이크 신호 루프·티어 판정 개선 및 채널 대결(최대 3R), 프로필 미니게임 전적 연동</li>
+            <li>명패 색상 적용 범위 확장 및 환영/퇴장 {join_order}·{inviter} 치환자 추가</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-card-head">
+            <span class="patch-ver">v0.6.0 ~ v0.7.0</span>
+            <h2>아바타 옷장 · 3단계 초기 설정 마법사 · 베타 한정 보상</h2>
+            <span style="margin-left:auto; font-size:0.82rem; color:var(--text-muted);">2026-12-27</span>
+          </div>
+          <ul>
+            <li>아바타 코디 옷장(기본 2칸 무료·최대 5칸) 및 1280×1280 고화질 PNG 저장, /임베드작성 구분선 카드</li>
+            <li>베타 한정 [BETA] 4단계 보상, 3단계 초기 설정 마법사, 우클릭 앱 메뉴 3종, /유저점검, /설정 권한점검</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-card-head">
+            <span class="patch-ver">v0.1.0 ~ v0.5.0</span>
+            <h2>단풍봇 베타 배포 · 아바타 드레스룸 · 퀴즈/요리 · 그림 길라잡이</h2>
+            <span style="margin-left:auto; font-size:0.82rem; color:var(--text-muted);">2026-12-27</span>
+          </div>
+          <ul>
+            <li>단풍봇 베타 버전 배포 시작 (추후 별도 재초대 없이 정식 전환)</li>
+            <li>9슬롯 컨트리볼 아바타 드레스룸 및 자격 해금 알림 시스템</li>
+            <li>상식 퀴즈 775문항·5문제 골든벨, 불조절 /요리 및 120종 /요리도감, 그림 길라잡이 4장 도입</li>
+          </ul>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color:#f2f3f5;">단풍봇 (Danpung Bot)</strong> · team DanPung. 2023.04.20<br />
+          <span>운영: 이상 (_i_sang) · v0.9.3 (Beta)</span>
+        </div>
+        <div class="footer-links">
+          <a href="commands.html">명령어 모음</a>
+          <a href="guide.html">서버 설정 가이드</a>
+          <a href="changelog.html">패치노트</a>
+          <a data-link="support" href="https://discord.gg/kFcyNQNSje">서포트 서버</a>
+          <a data-link="koreanbots" href="#koreanbots-pending">Koreanbots</a>
+          <a href="terms.html">이용약관</a>
+          <a href="privacy.html">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="footer-sub">
+        <span>© team DanPung · Operated by 이상 (_i_sang)</span>
+        <span>단풍봇은 Discord Inc.와 제휴 관계가 없는 독립 디스코드 봇입니다.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
