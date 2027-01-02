@@ -241,15 +241,27 @@ window.SITE_CONFIG = {
       });
     }
 
-    // 4) 단풍이 이름 변경 버튼 데모
-    const petBtn = document.getElementById("demoPetRenameBtn");
+    // 4) 단풍이 v0.9.4 대시보드 버튼 데모 (돌보기·쓰다듬기·대화하기·전적/가방·새로고침 등)
     const petOut = document.getElementById("demoPetOut");
-    if (petBtn && petOut) {
-      petBtn.addEventListener("click", () => {
+    document.querySelectorAll("[data-pet-act]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (!petOut) return;
+        const act = btn.getAttribute("data-pet-act");
         petOut.hidden = false;
-        petOut.innerHTML = `<div><strong>✏️ 단풍이 이름 짓기 (최초 무료)</strong></div><div style="margin-top:4px;">실제 디스코드에서는 2~8자 이름을 입력하는 모달 창이 열립니다. 최초 1회 무료, 이후 변경 시 5,000G가 소모됩니다.</div><div class="dc-ephemeral-foot">나에게만 보임 · 미리보기 데모</div>`;
+        const map = {
+          grow: `<div><strong>🌱 단풍이 돌보기 완료! (+24 EXP · 784/1120)</strong></div><div style="margin-top:4px;">💚 기분 <code>+8</code> (🤩 <strong>황홀</strong> <code>100/100</code>)<br/>❤️ 친밀도 <code>+2</code> (🧡 <strong>단짝</strong> · 누적 <code>242</code>)<br/>🍂 <strong>낙엽 줍줍!</strong> 반짝이는 골드 <strong>+85G</strong> 발견!</div>`,
+          pet: `<div><strong>🫳 🛡️ 단풍이을(를) 다정하게 쓰다듬어 주었어요!</strong></div><div style="margin-top:4px;"><em>“단단한 철투구 위를 톡톡 두드리자 쑥스러운지 괜히 단풍 방패만 고쳐 잡아요.”</em><br/>💚 기분 <code>+4</code> (🤩 황홀 <code>96/100</code>) · ❤️ 친밀도 <code>+2</code> (5분 쿨타임)</div>`,
+          talk: `<div><strong>💬 🛡️ 단풍이 (🔥 호전적인)</strong></div><div style="margin-top:4px;"><em>“방패도 대검도 빈틈없이 점검 끝났어요! 오늘 무한의 탑 기록 한 번 갈아치워 볼까요?”</em><br/>💚 기분 <code>+7</code> · ❤️ 친밀도 <code>+4</code> (15분 쿨타임)</div>`,
+          explore: `<div><strong>🧭 탐험 · 무한의 탑 4탭 허브</strong></div><div style="margin-top:4px;">일반 탐험(일 5회) · 무한의 탑(방치 등반) · 영구 유물 4종 · 환생(친밀도·+강 유지)을 본인 전용 팝업에서 바로 진행합니다.</div>`,
+          detail: `<div><strong>📊 🛡️ 단풍이 상세 전적 · 가방</strong></div><div style="margin-top:4px;">🏆 환생 <strong>1회</strong> · 최고 <strong>Lv.28</strong> · 최고 <strong>+11강</strong> · 탑 <strong>42층</strong><br/>⚔️ 대결 공식전: 18승 6패 (75.0%) · 점수 <code>1,240점</code> · 4연승<br/>🎒 가방: 🧪 영양제 <code>2개</code> · 🌱 비료 <code>1회</code> · 🍯 꿀떡 <code>2개</code> · 🎭 성격권 <code>1개</code><br/><span style="opacity:0.85;">※ 실제 팝업 하단에서 🍯 꿀떡 먹이기 · 🎭 성격 변경권 · 🔄 새로고침을 바로 누를 수 있어요!</span></div>`,
+          enhance: `<div><strong>⚒️ 단풍이 장비 강화 (+11강 → +12강)</strong></div><div style="margin-top:4px;">골드를 사용해 최대 <code>+15강</code>까지 강화합니다. 강화 보호권 보유 시 실패 하락을 자동 방어합니다.</div>`,
+          shop: `<div><strong>🛒 단풍이 상점 (소모품 9종)</strong></div><div style="margin-top:4px;">영양제·고급 비료·전투 물약·보호권·질풍·꿀떡·행운 거름·투지 부적·성격 변경권을 구매합니다.</div>`,
+          rename: `<div><strong>✏️ 단풍이 이름 짓기 (최초 무료)</strong></div><div style="margin-top:4px;">실제 디스코드에서는 2~8자 이름을 입력하는 모달 창이 열립니다. 최초 1회 무료, 이후 변경 시 <code>150,000G</code>가 소모됩니다.</div>`,
+          refresh: `<div><strong>🔄 대시보드 최신 상태 갱신 완료!</strong></div><div style="margin-top:4px;">탐험·강화·요리 먹이기 등으로 바뀐 레벨·게이지·진화 이미지를 명령어 재입력 없이 그 자리에서 바로 반영합니다.</div>`,
+        };
+        petOut.innerHTML = `${map[act] || ""}<div class="dc-ephemeral-foot">나에게만 보임 · v0.9.4 미리보기 데모</div>`;
       });
-    }
+    });
 
     // 5) 블랙잭 4버튼 데모
     const bjOut = document.getElementById("demoBjOut");
@@ -393,8 +405,8 @@ window.SITE_CONFIG = {
         <div><strong>🍁 [단풍엔터테이먼트 대주주] 이상님의 단풍이 · 결투 전적</strong></div>
         <div style="margin-top:6px;">
           <strong>🍁 단풍이</strong><br/>
-          • <code>단풍이</code> · <strong>Lv.28</strong> (EXP <code>1,420</code>) · 강화: <strong>+11강</strong><br/>
-          • 기분: <code>86/100</code> · 탐험 완료: <code>19회</code>
+          • 🛡️ 전사 단풍이 「<code>단풍이</code>」 · <strong>Lv.28</strong> (EXP <code>760</code>) · 강화: <strong>+11강</strong><br/>
+          • 기분: <code>92/100</code> · 🧡 친밀도: <strong>단짝</strong>(<code>240</code>) · 탐험 완료: <code>19회</code>
         </div>
         <div style="margin-top:6px;">
           <strong>⚔️ 공식 결투 · 대결</strong><br/>
