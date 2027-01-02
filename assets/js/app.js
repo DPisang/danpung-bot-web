@@ -592,11 +592,40 @@ window.SITE_CONFIG = {
     onScroll();
   }
 
+  function bindQrShare() {
+    const copyBtn = document.getElementById("copySiteLinkBtn");
+    if (!copyBtn) return;
+    copyBtn.addEventListener("click", () => {
+      const url = copyBtn.getAttribute("data-copy-url") || window.location.href;
+      const done = () => {
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = "✅ 주소 복사됨!";
+        if (typeof showToast === "function") {
+          showToast("링크 복사됨", `<code>${url}</code>가 클립보드에 복사되었습니다.`, false);
+        }
+        setTimeout(() => {
+          copyBtn.textContent = orig;
+        }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(() => {});
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     bindLinks();
     bindMobileNav();
     bindDiscordPreview();
     initCommands();
     bindLegalToc();
+    bindQrShare();
   });
 })();
